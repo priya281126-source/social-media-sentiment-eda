@@ -1,0 +1,1206 @@
+Post_ID,Text,Sentiment,Platform,Country,Hashtags,Likes,Retweets,Comments,Timestamp,Year,Month,Day,Hour
+1,Surprise visit from an old friend made my whole week,Joy,Instagram,Canada,#love #coffee #music,55,20,2.0,2023-08-02 06:00:00,2023,8,2,6
+2,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,Canada,#motivation #tech #coffee,24,10,3.0,2025-09-14 13:00:00,2025,9,14,13
+3,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,Brazil,#fitness #love,101,25,7.0,2024-07-27 04:00:00,2024,7,27,4
+4,"Missing home a lot today, some days are just harder than others",Sadness,Instagram,Australia,#music #tech,42,14,4.0,2025-06-01 22:00:00,2025,6,1,22
+5,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,USA,#fashion #nature,41,11,6.0,2025-06-29 22:00:00,2025,6,29,22
+6,"Traffic ruined my whole morning, this city needs better planning",Negative,Facebook,USA,#art #travel,17,7,4.0,2023-03-16 07:00:00,2023,3,16,7
+7,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Canada,#family #sports #coffee,47,13,4.0,2025-01-18 09:00:00,2025,1,18,9
+8,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,India,#health #tech,64,18,7.0,2024-01-01 10:00:00,2024,1,1,10
+9,"Really disappointed with the service today, expected so much better",Negative,Twitter,UK,#books,5,2,0.0,2025-09-20 01:00:00,2025,9,20,1
+10,Furious about the delayed flight with zero updates from staff,Anger,Instagram,India,#fitness #art,122,49,10.0,2023-08-28 21:00:00,2023,8,28,21
+11,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,Australia,#motivation #health #love,163,56,15.0,2023-02-06 18:00:00,2023,2,6,18
+12,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Facebook,Brazil,#sports #gaming,86,33,13.0,2024-12-28 07:00:00,2024,12,28,7
+13,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Canada,#family,114,43,11.0,2024-08-27 13:00:00,2024,8,27,13
+14,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,UK,#love #tech #art,65,22,14.0,2024-08-31 09:00:00,2024,8,31,9
+15,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,UK,#news #weekend #art,45,13,6.0,2023-10-16 05:00:00,2023,10,16,5
+16,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,India,#photography #art,56,21,4.0,2024-06-25 07:00:00,2024,6,25,7
+17,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,UK,#food #gaming,37,14,4.0,2025-11-21 02:00:00,2025,11,21,2
+18,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Canada,#health,37,15,3.0,2025-04-16 19:00:00,2025,4,16,19
+19,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,Australia,#nature #sports,8,3,,2025-12-14 15:00:00,2025,12,14,15
+20,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,USA,#health #travel #love,31,9,2.0,2023-12-31 22:00:00,2023,12,31,22
+21,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,USA,#travel #family,79,30,5.0,2025-08-10 00:00:00,2025,8,10,0
+22,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#fashion,71,25,7.0,2024-02-24 15:00:00,2024,2,24,15
+23,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,Nigeria,#fashion,52,17,8.0,2025-10-21 13:00:00,2025,10,21,13
+24,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,Canada,#fitness,71,24,12.0,2025-08-05 14:00:00,2025,8,5,14
+25,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,USA,#gaming #health,88,28,15.0,2023-06-30 23:00:00,2023,6,30,23
+26,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,Nigeria,#photography #tech #weekend,33,13,5.0,2025-11-30 09:00:00,2025,11,30,9
+27,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,India,#food #music #health,169,47,20.0,2024-10-27 03:00:00,2024,10,27,3
+28,Surprise visit from an old friend made my whole week,Joy,Twitter,India,#weekend #fashion #nature,15,5,2.0,2025-04-30 00:00:00,2025,4,30,0
+29,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Japan,#fitness,32,11,2.0,2024-09-26 11:00:00,2024,9,26,11
+30,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,USA,#weekend #news #health,106,46,5.0,2023-08-26 04:00:00,2023,8,26,4
+31,"Missing home a lot today, some days are just harder than others",Sadness,Instagram,USA,#music #fitness,137,55,19.0,2025-12-14 03:00:00,2025,12,14,3
+32,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,Canada,#photography #fitness,32,9,3.0,2023-05-04 03:00:00,2023,5,4,3
+33,"Dancing around the kitchen, today is just a good day",Joy,Twitter,USA,#love #photography #art,123,51,14.0,2025-06-04 06:00:00,2025,6,4,6
+34,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,Australia,#work #music #sports,18,8,,2023-08-18 02:00:00,2023,8,18,2
+35,"Dancing around the kitchen, today is just a good day",Joy,Instagram,USA,#weekend #work #coffee,25,7,3.0,2025-05-10 11:00:00,2025,5,10,11
+36,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,USA,#music #sports #books,38,9,6.0,2024-04-07 15:00:00,2024,4,7,15
+37,"Dancing around the kitchen, today is just a good day",Joy,Twitter,USA,#work,44,15,7.0,2023-09-16 06:00:00,2023,9,16,6
+38,"Dancing around the kitchen, today is just a good day",Joy,Instagram,India,#tech,55,22,7.0,2023-09-17 03:00:00,2023,9,17,3
+39,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,USA,#family #news #fashion,37,16,4.0,2023-12-16 13:00:00,2023,12,16,13
+40,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,USA,#food #photography #art,11,3,1.0,2025-09-13 02:00:00,2025,9,13,2
+41,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Twitter,Brazil,#fashion #art,29,13,3.0,2025-04-22 17:00:00,2025,4,22,17
+42,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,UK,#nature #travel #fitness,51,12,6.0,2025-01-04 09:00:00,2025,1,4,9
+43,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,UK,#fitness #news #gaming,27,9,6.0,2024-11-20 09:00:00,2024,11,20,9
+44,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,USA,#music,13,4,2.0,2024-04-01 05:00:00,2024,4,1,5
+45,Heading to a meeting downtown later this afternoon,Neutral,Facebook,UK,#news #travel,77,31,11.0,2025-09-14 06:00:00,2025,9,14,6
+46,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,UK,#motivation,12,5,1.0,2023-10-27 03:00:00,2023,10,27,3
+47,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Canada,#gaming #fitness #food,39,16,6.0,2025-10-29 13:00:00,2025,10,29,13
+48,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#sports #food #nature,7,2,1.0,2024-02-21 03:00:00,2024,2,21,3
+49,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,Nigeria,#photography #fitness,95,37,14.0,2024-01-09 16:00:00,2024,1,9,16
+50,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,Nigeria,#fashion #health #work,29,11,4.0,2024-06-05 06:00:00,2024,6,5,6
+51,Surprise visit from an old friend made my whole week,Joy,Twitter,USA,#gaming,57,15,9.0,2025-03-30 13:00:00,2025,3,30,13
+52,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,USA,#weekend #sports #gaming,31,8,5.0,2025-02-20 12:00:00,2025,2,20,12
+53,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,USA,#work #books #fashion,83,33,11.0,2025-04-19 15:00:00,2025,4,19,15
+54,"Can't wait for the concert this weekend, counting down the hours",Excitement,Instagram,Canada,#news #art #health,69,24,8.0,2023-04-08 18:00:00,2023,4,8,18
+55,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,USA,#news #family,201,57,31.0,2023-06-26 13:00:00,2023,6,26,13
+56,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Brazil,#motivation,151,51,13.0,2025-07-18 20:00:00,2025,7,18,20
+57,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,Australia,#work #coffee #gaming,43,16,4.0,2025-12-10 06:00:00,2025,12,10,6
+58,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Germany,#fitness #art,60,21,7.0,2023-05-20 18:00:00,2023,5,20,18
+59,"Can't believe how bad that experience was, never going back",Negative,Twitter,India,#gaming,97,26,5.0,2025-09-17 08:00:00,2025,9,17,8
+60,Heading to a meeting downtown later this afternoon,Neutral,Twitter,France,#weekend #fitness,33,15,5.0,2023-10-15 15:00:00,2023,10,15,15
+61,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,USA,#sports #family,79,32,6.0,2025-12-08 11:00:00,2025,12,8,11
+62,Surprise visit from an old friend made my whole week,Joy,Instagram,India,#family #books #tech,19,6,2.0,2025-12-23 21:00:00,2025,12,23,21
+63,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,UK,#family #books,64,21,,2024-11-28 06:00:00,2024,11,28,6
+64,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,Japan,#fitness #fashion #nature,39,14,5.0,2023-07-28 12:00:00,2023,7,28,12
+65,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Canada,#weekend,25,7,3.0,2025-05-13 03:00:00,2025,5,13,3
+66,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,Germany,#food #travel #news,70,26,8.0,2023-04-21 15:00:00,2023,4,21,15
+67,"Missing home a lot today, some days are just harder than others",Sadness,Instagram,USA,#music,102,29,12.0,2024-01-01 00:00:00,2024,1,1,0
+68,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,France,#photography #gaming #work,41,14,4.0,2024-11-30 09:00:00,2024,11,30,9
+69,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,India,#work #food #sports,25,7,2.0,2023-03-16 00:00:00,2023,3,16,0
+70,"Really disappointed with the service today, expected so much better",Negative,Twitter,India,#gaming,15,4,2.0,2024-03-06 07:00:00,2024,3,6,7
+71,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,France,#fashion #motivation,178,77,6.0,2025-05-22 11:00:00,2025,5,22,11
+72,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,UK,#music #fitness,23,8,3.0,2023-04-11 07:00:00,2023,4,11,7
+73,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Facebook,UK,#coffee,48,17,5.0,2024-02-06 09:00:00,2024,2,6,9
+74,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Canada,#tech,27,7,4.0,2023-01-05 03:00:00,2023,1,5,3
+75,"Can't believe how bad that experience was, never going back",Negative,Twitter,USA,#books,54,17,3.0,2024-12-21 17:00:00,2024,12,21,17
+76,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,UK,#motivation #photography,29,11,3.0,2023-03-28 19:00:00,2023,3,28,19
+77,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,USA,#fitness,44,16,5.0,2023-11-04 10:00:00,2023,11,4,10
+78,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#food #motivation #gaming,51,12,8.0,2024-07-26 01:00:00,2024,7,26,1
+79,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,Brazil,#photography,113,41,15.0,2023-08-23 01:00:00,2023,8,23,1
+80,Furious about the delayed flight with zero updates from staff,Anger,Instagram,Canada,#family,99,36,7.0,2023-09-10 16:00:00,2023,9,10,16
+81,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,UK,#nature,41,17,4.0,2025-07-03 22:00:00,2025,7,3,22
+82,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,India,#weekend #fashion,25,8,4.0,2025-05-01 20:00:00,2025,5,1,20
+83,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,India,#nature #family,17,4,1.0,2023-03-30 09:00:00,2023,3,30,9
+84,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,Canada,#fashion #gaming,18,5,2.0,2025-07-27 11:00:00,2025,7,27,11
+85,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,Nigeria,#nature #family,74,22,9.0,2024-05-27 03:00:00,2024,5,27,3
+86,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Japan,#books #family #food,20,8,2.0,2023-06-08 01:00:00,2023,6,8,1
+87,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,UK,#gaming #music,91,19,21.0,2025-09-19 18:00:00,2025,9,19,18
+88,"Can't wait for the concert this weekend, counting down the hours",Excitement,Instagram,UK,#fitness #fashion,48,16,5.0,2024-01-05 10:00:00,2024,1,5,10
+89,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,India,#books #health #tech,87,37,12.0,2023-12-23 11:00:00,2023,12,23,11
+90,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,Canada,#art #family #photography,229,80,20.0,2023-06-10 08:00:00,2023,6,10,8
+91,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,India,#travel #music #books,1,0,0.0,2025-08-28 07:00:00,2025,8,28,7
+92,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Canada,#art,36,10,6.0,2023-11-10 23:00:00,2023,11,10,23
+93,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Canada,#family,30,8,3.0,2024-10-10 19:00:00,2024,10,10,19
+94,Furious about the delayed flight with zero updates from staff,Anger,Twitter,UK,#nature #news,38,16,4.0,2023-09-19 16:00:00,2023,9,19,16
+95,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,UK,#travel #fashion,36,13,3.0,2025-09-07 09:00:00,2025,9,7,9
+96,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,UK,#travel,22,8,2.0,2025-05-11 17:00:00,2025,5,11,17
+97,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#fitness,145,43,23.0,2024-07-04 08:00:00,2024,7,4,8
+98,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#photography,37,13,4.0,2024-01-14 12:00:00,2024,1,14,12
+99,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,Australia,#music #tech,62,18,1.0,2024-12-18 03:00:00,2024,12,18,3
+100,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,UK,#tech,51,21,10.0,2024-06-26 17:00:00,2024,6,26,17
+101,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,USA,#nature #gaming,9,4,1.0,2025-10-27 01:00:00,2025,10,27,1
+102,Surprise visit from an old friend made my whole week,Joy,Instagram,Canada,#weekend #music,54,20,6.0,2025-01-07 17:00:00,2025,1,7,17
+103,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,Australia,#sports #gaming #love,74,24,14.0,2023-01-30 14:00:00,2023,1,30,14
+104,"Said goodbye to a good friend who moved away, feeling low",Sadness,Facebook,UK,#food,89,20,10.0,2025-06-19 01:00:00,2025,6,19,1
+105,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,Brazil,#music #fashion #books,55,15,6.0,2023-07-31 12:00:00,2023,7,31,12
+106,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Nigeria,#music,21,9,1.0,2023-11-26 05:00:00,2023,11,26,5
+107,Furious about the delayed flight with zero updates from staff,Anger,Twitter,Canada,#family,28,8,2.0,2024-04-22 11:00:00,2024,4,22,11
+108,Furious about the delayed flight with zero updates from staff,Anger,Twitter,Australia,#gaming #books #nature,33,11,4.0,2023-08-18 00:00:00,2023,8,18,0
+109,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#sports,32,12,4.0,2025-10-28 17:00:00,2025,10,28,17
+110,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,Japan,#travel #sports,17,7,2.0,2025-12-07 12:00:00,2025,12,7,12
+111,Heading to a meeting downtown later this afternoon,Neutral,Instagram,UK,#music #sports,19,6,2.0,2023-06-20 08:00:00,2023,6,20,8
+112,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Nigeria,#photography,17,6,2.0,2023-12-17 21:00:00,2023,12,17,21
+113,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Canada,#books #health #nature,28,10,1.0,2024-02-10 15:00:00,2024,2,10,15
+114,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#gaming #art,117,37,16.0,2025-01-04 14:00:00,2025,1,4,14
+115,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,USA,#music #motivation,93,30,12.0,2024-10-16 03:00:00,2024,10,16,3
+116,"Said goodbye to a good friend who moved away, feeling low",Sadness,Facebook,Australia,#motivation,38,14,8.0,2025-01-12 12:00:00,2025,1,12,12
+117,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Canada,#nature #coffee #travel,27,10,3.0,2023-02-03 16:00:00,2023,2,3,16
+118,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#music #fashion,47,21,4.0,2024-07-16 22:00:00,2024,7,16,22
+119,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Australia,#family #news #art,5,2,1.0,2023-08-19 14:00:00,2023,8,19,14
+120,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Brazil,#books,180,73,19.0,2023-09-08 04:00:00,2023,9,8,4
+121,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,India,#news #work #fashion,41,12,6.0,2025-04-28 16:00:00,2025,4,28,16
+122,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,India,#food #fitness,93,35,11.0,2023-06-04 01:00:00,2023,6,4,1
+123,"Really disappointed with the service today, expected so much better",Negative,Twitter,USA,#sports #motivation,89,28,6.0,2023-02-04 07:00:00,2023,2,4,7
+124,Surprise visit from an old friend made my whole week,Joy,Twitter,Germany,#photography #fashion #health,133,49,7.0,2024-06-17 22:00:00,2024,6,17,22
+125,"Angry that my order arrived broken again, third time this month",Anger,Twitter,UK,#fitness,79,30,10.0,2025-03-16 19:00:00,2025,3,16,19
+126,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Brazil,#love #gaming,51,18,9.0,2024-07-13 21:00:00,2024,7,13,21
+127,Furious about the delayed flight with zero updates from staff,Anger,Twitter,UK,#motivation #food #nature,64,30,8.0,2023-06-26 08:00:00,2023,6,26,8
+128,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,Canada,#health #family #travel,130,55,20.0,2025-04-26 16:00:00,2025,4,26,16
+129,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,UK,#coffee,25,10,4.0,2024-02-22 16:00:00,2024,2,22,16
+130,Surprise visit from an old friend made my whole week,Joy,Instagram,USA,#photography #music,18,7,2.0,2025-02-16 05:00:00,2025,2,16,5
+131,Surprise visit from an old friend made my whole week,Joy,Twitter,Germany,#music,21,9,2.0,2023-08-10 22:00:00,2023,8,10,22
+132,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,India,#nature,49,14,6.0,2025-09-25 23:00:00,2025,9,25,23
+133,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,India,#love #motivation #fashion,52,22,9.0,2023-11-07 02:00:00,2023,11,7,2
+134,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Japan,#love,41,12,6.0,2025-11-29 18:00:00,2025,11,29,18
+135,Furious about the delayed flight with zero updates from staff,Anger,Instagram,Japan,#books #love #art,109,35,16.0,2024-02-18 10:00:00,2024,2,18,10
+136,Surprise visit from an old friend made my whole week,Joy,Twitter,Brazil,#travel,21,8,2.0,2025-03-07 16:00:00,2025,3,7,16
+137,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,USA,#books,32,13,4.0,2024-07-03 13:00:00,2024,7,3,13
+138,"Can't believe how bad that experience was, never going back",Negative,Instagram,Canada,#travel,46,13,5.0,2023-03-25 05:00:00,2023,3,25,5
+139,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Brazil,#fashion #work #photography,202,66,24.0,2023-04-18 02:00:00,2023,4,18,2
+140,Heading to a meeting downtown later this afternoon,Neutral,Twitter,UK,#weekend #family,77,27,13.0,2024-03-19 12:00:00,2024,3,19,12
+141,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,USA,#books,52,18,1.0,2023-07-31 20:00:00,2023,7,31,20
+142,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,Germany,#travel,50,20,6.0,2024-10-28 19:00:00,2024,10,28,19
+143,"Traffic ruined my whole morning, this city needs better planning",Negative,Facebook,India,#coffee #food,109,57,13.0,2023-06-01 06:00:00,2023,6,1,6
+144,"Can't believe how bad that experience was, never going back",Negative,Instagram,Canada,#music #health #motivation,206,76,13.0,2024-10-08 20:00:00,2024,10,8,20
+145,Heading to a meeting downtown later this afternoon,Neutral,Instagram,France,#art #news #sports,97,30,14.0,2023-08-13 08:00:00,2023,8,13,8
+146,"Really disappointed with the service today, expected so much better",Negative,Twitter,Canada,#coffee #health #nature,43,12,4.0,2023-07-18 13:00:00,2023,7,18,13
+147,"So thankful for my team, could not have shipped this without them",Gratitude,Twitter,India,#motivation,14,5,1.0,2024-02-06 07:00:00,2024,2,6,7
+148,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,UK,#tech #love #sports,34,10,7.0,2024-09-30 12:00:00,2024,9,30,12
+149,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,India,#books #coffee #work,13,5,2.0,2024-03-13 12:00:00,2024,3,13,12
+150,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,USA,#fashion,91,34,13.0,2024-01-18 16:00:00,2024,1,18,16
+151,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,Germany,#nature #food,12,4,2.0,2024-01-08 11:00:00,2024,1,8,11
+152,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,Brazil,#health #sports,25,11,3.0,2024-01-07 12:00:00,2024,1,7,12
+153,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,UK,#love #sports #work,7,2,1.0,2024-03-18 15:00:00,2024,3,18,15
+154,Furious about the delayed flight with zero updates from staff,Anger,Instagram,UK,#fashion #gaming #music,16,6,2.0,2025-07-02 10:00:00,2025,7,2,10
+155,"Can't believe how bad that experience was, never going back",Negative,Twitter,Brazil,#photography,71,27,6.0,2024-09-24 12:00:00,2024,9,24,12
+156,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,USA,#news #coffee,87,34,6.0,2024-04-07 02:00:00,2024,4,7,2
+157,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,India,#gaming #nature,44,18,6.0,2025-03-31 20:00:00,2025,3,31,20
+158,"Really disappointed with the service today, expected so much better",Negative,Instagram,India,#fitness #weekend,50,19,6.0,2024-07-31 03:00:00,2024,7,31,3
+159,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Australia,#photography,14,6,1.0,2025-11-05 20:00:00,2025,11,5,20
+160,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#coffee,45,14,6.0,2024-09-08 18:00:00,2024,9,8,18
+161,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Australia,#fitness,38,15,4.0,2023-08-25 22:00:00,2023,8,25,22
+162,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,UK,#art,54,21,8.0,2024-09-08 00:00:00,2024,9,8,0
+163,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,Canada,#sports,88,37,12.0,2025-04-27 05:00:00,2025,4,27,5
+164,Heading to a meeting downtown later this afternoon,Neutral,Twitter,USA,#love #food #work,72,19,7.0,2023-08-22 01:00:00,2023,8,22,1
+165,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,India,#sports #gaming,86,26,12.0,2023-08-10 10:00:00,2023,8,10,10
+166,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,India,#sports,43,17,4.0,2024-10-18 21:00:00,2024,10,18,21
+167,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,USA,#art #news #travel,40,9,4.0,2025-08-26 18:00:00,2025,8,26,18
+168,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,USA,#photography #music,21,8,2.0,2024-01-02 16:00:00,2024,1,2,16
+169,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,USA,#gaming #news,46,19,8.0,2024-07-08 20:00:00,2024,7,8,20
+170,"Grateful for the little things today, feeling really blessed",Gratitude,Facebook,UK,#coffee #food,30,10,3.0,2024-12-18 00:00:00,2024,12,18,0
+171,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#photography #tech #nature,172,57,30.0,2024-12-27 18:00:00,2024,12,27,18
+172,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Japan,#weekend,82,24,16.0,2023-06-09 07:00:00,2023,6,9,7
+173,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,India,#fitness,5,2,0.0,2024-03-08 16:00:00,2024,3,8,16
+174,"Missing home a lot today, some days are just harder than others",Sadness,Facebook,Germany,#health #food #weekend,24,8,0.0,2025-12-24 18:00:00,2025,12,24,18
+175,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,France,#motivation,34,11,6.0,2025-08-30 16:00:00,2025,8,30,16
+176,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,USA,#coffee #nature,79,25,8.0,2025-04-25 10:00:00,2025,4,25,10
+177,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Canada,#food #love #nature,56,19,5.0,2023-01-27 14:00:00,2023,1,27,14
+178,"Missing home a lot today, some days are just harder than others",Sadness,Facebook,Brazil,#books,43,14,4.0,2024-04-01 11:00:00,2024,4,1,11
+179,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,Canada,#coffee,83,37,9.0,2023-02-26 15:00:00,2023,2,26,15
+180,"Angry that my order arrived broken again, third time this month",Anger,Instagram,India,#fashion #food #coffee,207,68,36.0,2023-11-26 11:00:00,2023,11,26,11
+181,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,India,#love #books,56,21,7.0,2025-08-05 09:00:00,2025,8,5,9
+182,"Missing home a lot today, some days are just harder than others",Sadness,Facebook,USA,#photography #fitness #weekend,26,8,4.0,2024-02-29 04:00:00,2024,2,29,4
+183,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,India,#family #news,52,17,7.0,2023-07-04 09:00:00,2023,7,4,9
+184,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,France,#motivation,95,25,10.0,2025-02-28 17:00:00,2025,2,28,17
+185,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Japan,#love,52,14,5.0,2025-04-11 20:00:00,2025,4,11,20
+186,Heading to a meeting downtown later this afternoon,Neutral,Instagram,USA,#art #coffee,66,19,9.0,2024-12-18 02:00:00,2024,12,18,2
+187,"Can't believe how bad that experience was, never going back",Negative,Twitter,Australia,#tech #news #family,30,11,5.0,2025-06-04 04:00:00,2025,6,4,4
+188,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,UK,#coffee #tech,17,7,3.0,2025-02-07 12:00:00,2025,2,7,12
+189,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Nigeria,#family #love,262,68,29.0,2024-11-25 16:00:00,2024,11,25,16
+190,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,USA,#food #art #fashion,41,13,5.0,2025-08-31 04:00:00,2025,8,31,4
+191,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,Japan,#art,91,26,13.0,2023-12-21 07:00:00,2023,12,21,7
+192,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,Brazil,#fitness,33,11,3.0,2024-05-14 01:00:00,2024,5,14,1
+193,Surprise visit from an old friend made my whole week,Joy,Twitter,USA,#fashion,25,10,2.0,2024-09-08 01:00:00,2024,9,8,1
+194,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,USA,#food,53,17,5.0,2025-01-03 03:00:00,2025,1,3,3
+195,"Really disappointed with the service today, expected so much better",Negative,Twitter,Brazil,#love #fitness,88,31,10.0,2024-06-05 17:00:00,2024,6,5,17
+196,Furious about the delayed flight with zero updates from staff,Anger,Twitter,USA,#books,91,38,13.0,2024-04-28 20:00:00,2024,4,28,20
+197,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,India,#coffee #weekend,60,22,10.0,2023-07-01 11:00:00,2023,7,1,11
+198,Heading to a meeting downtown later this afternoon,Neutral,Facebook,Nigeria,#work #motivation,57,18,4.0,2024-11-29 04:00:00,2024,11,29,4
+199,Furious about the delayed flight with zero updates from staff,Anger,Twitter,Canada,#travel #fitness #music,28,10,3.0,2023-05-16 22:00:00,2023,5,16,22
+200,"Angry that my order arrived broken again, third time this month",Anger,Twitter,UK,#health #food #news,46,14,5.0,2024-06-03 06:00:00,2024,6,3,6
+201,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,India,#tech,55,20,8.0,2024-03-23 03:00:00,2024,3,23,3
+202,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,USA,#music #family,24,9,2.0,2025-04-30 03:00:00,2025,4,30,3
+203,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Japan,#fitness #fashion #gaming,75,21,8.0,2024-06-05 08:00:00,2024,6,5,8
+204,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,UK,#food #tech,16,6,1.0,2023-01-06 17:00:00,2023,1,6,17
+205,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,USA,#tech #fashion #love,83,29,12.0,2024-07-08 09:00:00,2024,7,8,9
+206,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,UK,#music,31,12,4.0,2023-08-25 10:00:00,2023,8,25,10
+207,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Japan,#books #tech #coffee,80,31,8.0,2024-02-21 08:00:00,2024,2,21,8
+208,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#sports #music,32,12,4.0,2023-11-21 22:00:00,2023,11,21,22
+209,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,Brazil,#health #fitness,31,10,5.0,2023-07-02 16:00:00,2023,7,2,16
+210,"Can't believe how bad that experience was, never going back",Negative,Instagram,Australia,#photography #food #work,26,10,2.0,2025-11-01 15:00:00,2025,11,1,15
+211,"Missing home a lot today, some days are just harder than others",Sadness,Instagram,Brazil,#tech #photography #fashion,25,8,2.0,2023-10-05 10:00:00,2023,10,5,10
+212,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,France,#work #coffee #fitness,36,10,6.0,2024-07-09 12:00:00,2024,7,9,12
+213,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Brazil,#art #news #coffee,20,4,2.0,2025-06-25 21:00:00,2025,6,25,21
+214,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,Japan,#tech #news,13,5,2.0,2024-02-03 15:00:00,2024,2,3,15
+215,"Can't believe how bad that experience was, never going back",Negative,Instagram,USA,#fitness #art #sports,69,21,9.0,2025-10-23 19:00:00,2025,10,23,19
+216,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Germany,#fashion,105,39,12.0,2024-03-18 00:00:00,2024,3,18,0
+217,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Canada,#music #health,68,17,7.0,2025-11-02 20:00:00,2025,11,2,20
+218,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,Canada,#fashion #travel,8,3,1.0,2024-05-09 22:00:00,2024,5,9,22
+219,"Said goodbye to a good friend who moved away, feeling low",Sadness,Facebook,Nigeria,#news #fashion #gaming,28,10,5.0,2023-01-16 16:00:00,2023,1,16,16
+220,Furious about the delayed flight with zero updates from staff,Anger,Twitter,France,#news #health #work,32,10,5.0,2025-08-08 22:00:00,2025,8,8,22
+221,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,Australia,#photography #fitness,105,39,8.0,2025-08-04 13:00:00,2025,8,4,13
+222,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,India,#photography #food,57,18,10.0,2025-11-19 06:00:00,2025,11,19,6
+223,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,India,#coffee #tech,65,23,7.0,2023-05-16 14:00:00,2023,5,16,14
+224,"So frustrated with how that meeting went, nothing got resolved",Anger,Facebook,UK,#sports,9,3,1.0,2025-07-13 15:00:00,2025,7,13,15
+225,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,UK,#motivation #family,22,9,2.0,2024-01-10 03:00:00,2024,1,10,3
+226,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,UK,#health,9,3,1.0,2025-07-10 04:00:00,2025,7,10,4
+227,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,USA,#music,46,14,7.0,2025-11-21 06:00:00,2025,11,21,6
+228,"Can't believe how bad that experience was, never going back",Negative,Instagram,USA,#books,172,56,19.0,2023-08-06 13:00:00,2023,8,6,13
+229,"Really disappointed with the service today, expected so much better",Negative,Instagram,Germany,#fashion,36,14,6.0,2024-02-11 03:00:00,2024,2,11,3
+230,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,India,#gaming #news,36,11,5.0,2023-10-22 18:00:00,2023,10,22,18
+231,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Japan,#nature #tech #work,20,7,2.0,2023-11-30 02:00:00,2023,11,30,2
+232,Heading to a meeting downtown later this afternoon,Neutral,Twitter,Canada,#love,26,9,2.0,2024-10-14 22:00:00,2024,10,14,22
+233,"Missing home a lot today, some days are just harder than others",Sadness,Facebook,USA,#gaming,37,13,5.0,2024-03-27 16:00:00,2024,3,27,16
+234,Surprise visit from an old friend made my whole week,Joy,Instagram,USA,#music #work,227,68,26.0,2024-12-19 08:00:00,2024,12,19,8
+235,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,USA,#coffee #health #tech,83,21,5.0,2025-01-08 08:00:00,2025,1,8,8
+236,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,France,#books #nature,100,38,15.0,2023-08-10 16:00:00,2023,8,10,16
+237,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,USA,#food #tech #travel,129,51,13.0,2023-02-18 02:00:00,2023,2,18,2
+238,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,India,#nature #motivation,57,15,10.0,2025-03-28 17:00:00,2025,3,28,17
+239,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,Japan,#tech,32,12,2.0,2023-07-18 13:00:00,2023,7,18,13
+240,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,France,#fashion #motivation #tech,22,9,2.0,2023-08-07 05:00:00,2023,8,7,5
+241,"Dancing around the kitchen, today is just a good day",Joy,Facebook,USA,#work,28,11,3.0,2024-10-20 21:00:00,2024,10,20,21
+242,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,USA,#photography,174,57,14.0,2023-10-15 15:00:00,2023,10,15,15
+243,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#sports #weekend,108,33,11.0,2023-07-27 03:00:00,2023,7,27,3
+244,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,USA,#sports,283,100,54.0,2023-12-02 15:00:00,2023,12,2,15
+245,"Really disappointed with the service today, expected so much better",Negative,Instagram,USA,#nature,78,28,10.0,2024-07-26 09:00:00,2024,7,26,9
+246,Rainy days like this make me a little nostalgic and sad,Sadness,Facebook,Canada,#food,11,4,1.0,2025-07-15 18:00:00,2025,7,15,18
+247,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,Nigeria,#tech #news #love,100,34,5.0,2025-12-18 11:00:00,2025,12,18,11
+248,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,India,#motivation #gaming,143,42,7.0,2025-03-12 23:00:00,2025,3,12,23
+249,Surprise visit from an old friend made my whole week,Joy,Twitter,Canada,#fitness,118,44,12.0,2025-09-11 22:00:00,2025,9,11,22
+250,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,USA,#photography,29,11,3.0,2024-08-04 00:00:00,2024,8,4,0
+251,"Grateful for the little things today, feeling really blessed",Gratitude,Instagram,Germany,#art,25,9,3.0,2024-03-23 09:00:00,2024,3,23,9
+252,Heading to a meeting downtown later this afternoon,Neutral,Facebook,Canada,#nature,12,4,0.0,2025-06-16 04:00:00,2025,6,16,4
+253,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,Brazil,#family #sports,38,16,4.0,2023-11-28 10:00:00,2023,11,28,10
+254,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,Japan,#music #art,27,9,4.0,2025-06-09 03:00:00,2025,6,9,3
+255,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,UK,#news #sports,33,14,6.0,2025-12-29 12:00:00,2025,12,29,12
+256,Furious about the delayed flight with zero updates from staff,Anger,Instagram,USA,#coffee,109,34,5.0,2024-03-02 03:00:00,2024,3,2,3
+257,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,USA,#work #coffee #food,26,11,2.0,2024-11-24 14:00:00,2024,11,24,14
+258,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,India,#weekend #news,44,18,4.0,2025-05-05 10:00:00,2025,5,5,10
+259,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Japan,#photography,10,3,1.0,2025-05-07 23:00:00,2025,5,7,23
+260,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,UK,#gaming #weekend,36,16,3.0,2023-08-14 21:00:00,2023,8,14,21
+261,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,Germany,#news #photography,22,8,4.0,2025-11-20 14:00:00,2025,11,20,14
+262,Heading to a meeting downtown later this afternoon,Neutral,Facebook,Canada,#music,7,2,1.0,2024-07-05 10:00:00,2024,7,5,10
+263,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#photography #sports #weekend,32,11,4.0,2023-02-15 17:00:00,2023,2,15,17
+264,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,UK,#news #work,10,4,2.0,2023-05-10 16:00:00,2023,5,10,16
+265,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,Canada,#gaming #art,24,10,3.0,2025-03-07 03:00:00,2025,3,7,3
+266,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,Australia,#fashion #motivation,47,14,6.0,2024-04-12 09:00:00,2024,4,12,9
+267,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,India,#love #travel,110,38,10.0,2023-04-29 23:00:00,2023,4,29,23
+268,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#motivation #gaming #sports,21,8,1.0,2024-07-23 07:00:00,2024,7,23,7
+269,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Australia,#family #gaming,46,15,4.0,2024-10-18 00:00:00,2024,10,18,0
+270,Heading to a meeting downtown later this afternoon,Neutral,Twitter,USA,#motivation,25,12,5.0,2023-03-29 20:00:00,2023,3,29,20
+271,Surprise visit from an old friend made my whole week,Joy,Twitter,Japan,#sports,10,4,1.0,2024-01-19 22:00:00,2024,1,19,22
+272,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#sports,111,39,15.0,2024-05-21 15:00:00,2024,5,21,15
+273,Heading to a meeting downtown later this afternoon,Neutral,Twitter,USA,#travel #love,48,20,4.0,2025-05-04 15:00:00,2025,5,4,15
+274,Heading to a meeting downtown later this afternoon,Neutral,Instagram,India,#weekend,96,32,15.0,2024-12-14 08:00:00,2024,12,14,8
+275,"Dancing around the kitchen, today is just a good day",Joy,Instagram,India,#gaming #nature #tech,197,79,13.0,2023-04-06 08:00:00,2023,4,6,8
+276,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,India,#sports,30,8,2.0,2024-11-03 21:00:00,2024,11,3,21
+277,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,India,#fashion #travel #coffee,13,4,1.0,2025-09-15 20:00:00,2025,9,15,20
+278,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,France,#food #fitness,33,13,7.0,2023-03-01 11:00:00,2023,3,1,11
+279,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,India,#family,10,4,2.0,2025-12-16 07:00:00,2025,12,16,7
+280,"Can't believe how bad that experience was, never going back",Negative,Facebook,India,#food #fashion #motivation,73,23,7.0,2023-04-15 04:00:00,2023,4,15,4
+281,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,India,#photography #sports,147,45,14.0,2024-11-12 00:00:00,2024,11,12,0
+282,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,USA,#news #work,46,17,3.0,2024-01-20 11:00:00,2024,1,20,11
+283,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Canada,#travel,70,22,9.0,2025-03-11 13:00:00,2025,3,11,13
+284,Surprise visit from an old friend made my whole week,Joy,Twitter,USA,#travel #weekend,83,28,10.0,2025-07-11 16:00:00,2025,7,11,16
+285,"Can't believe how bad that experience was, never going back",Negative,Instagram,Canada,#motivation #books #fitness,205,81,31.0,2025-07-21 19:00:00,2025,7,21,19
+286,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,USA,#music #sports,143,46,22.0,2025-08-10 08:00:00,2025,8,10,8
+287,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,France,#fashion,6,2,1.0,2025-06-12 04:00:00,2025,6,12,4
+288,"Dancing around the kitchen, today is just a good day",Joy,Twitter,India,#nature,26,7,4.0,2023-12-06 20:00:00,2023,12,6,20
+289,"Really disappointed with the service today, expected so much better",Negative,Instagram,Nigeria,#fitness,68,24,6.0,2024-05-24 18:00:00,2024,5,24,18
+290,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,India,#travel #motivation #coffee,23,6,3.0,2025-02-26 12:00:00,2025,2,26,12
+291,"Angry that my order arrived broken again, third time this month",Anger,Facebook,USA,#motivation #weekend,27,9,3.0,2023-07-04 00:00:00,2023,7,4,0
+292,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Brazil,#work,57,16,8.0,2024-09-24 11:00:00,2024,9,24,11
+293,"Said goodbye to a good friend who moved away, feeling low",Sadness,Facebook,Canada,#books,45,19,6.0,2024-08-03 14:00:00,2024,8,3,14
+294,"Grateful for the little things today, feeling really blessed",Gratitude,Twitter,Germany,#music,81,37,10.0,2025-12-12 20:00:00,2025,12,12,20
+295,Rainy days like this make me a little nostalgic and sad,Sadness,Facebook,India,#work #art #love,35,10,5.0,2023-02-24 12:00:00,2023,2,24,12
+296,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,Canada,#coffee #books,2,1,,2023-04-14 11:00:00,2023,4,14,11
+297,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,Brazil,#tech #health #work,25,8,2.0,2023-02-02 09:00:00,2023,2,2,9
+298,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,Canada,#nature #news #photography,43,14,5.0,2024-08-22 09:00:00,2024,8,22,9
+299,Heading to a meeting downtown later this afternoon,Neutral,Instagram,UK,#nature #work #love,136,60,8.0,2024-08-26 00:00:00,2024,8,26,0
+300,Rainy days like this make me a little nostalgic and sad,Sadness,Instagram,Australia,#food,123,40,13.0,2024-10-10 02:00:00,2024,10,10,2
+301,Surprise visit from an old friend made my whole week,Joy,Instagram,Australia,#motivation #food #fitness,62,21,7.0,2023-09-23 18:00:00,2023,9,23,18
+302,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Japan,#art #news #health,24,7,4.0,2023-12-03 08:00:00,2023,12,3,8
+303,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,UK,#love #weekend #news,65,26,8.0,2024-04-01 20:00:00,2024,4,1,20
+304,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,India,#weekend #tech #love,12,2,2.0,2023-02-21 09:00:00,2023,2,21,9
+305,"Dancing around the kitchen, today is just a good day",Joy,Facebook,Germany,#health,21,7,3.0,2025-04-03 23:00:00,2025,4,3,23
+306,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,India,#nature #coffee #food,153,53,15.0,2023-02-27 04:00:00,2023,2,27,4
+307,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,Australia,#fitness #family #tech,40,13,5.0,2024-12-31 04:00:00,2024,12,31,4
+308,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,India,#work #motivation,88,35,13.0,2024-05-11 14:00:00,2024,5,11,14
+309,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#fitness #fashion #nature,12,5,2.0,2025-12-29 19:00:00,2025,12,29,19
+310,Surprise visit from an old friend made my whole week,Joy,Twitter,Australia,#love,85,24,10.0,2025-01-28 03:00:00,2025,1,28,3
+311,"So thankful for my team, could not have shipped this without them",Gratitude,Instagram,USA,#food #sports,60,27,3.0,2024-06-04 12:00:00,2024,6,4,12
+312,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,USA,#family,54,15,3.0,2025-02-05 05:00:00,2025,2,5,5
+313,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,Canada,#food #tech,63,26,7.0,2023-05-09 17:00:00,2023,5,9,17
+314,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Australia,#family,82,29,2.0,2023-07-18 13:00:00,2023,7,18,13
+315,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,Nigeria,#photography #tech,48,16,9.0,2024-06-30 15:00:00,2024,6,30,15
+316,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,UK,#news #photography #tech,38,13,5.0,2025-07-28 06:00:00,2025,7,28,6
+317,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#health #work,15,5,,2025-06-16 06:00:00,2025,6,16,6
+318,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Instagram,Japan,#art #tech #coffee,17,6,1.0,2024-02-17 15:00:00,2024,2,17,15
+319,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#weekend #travel #family,47,14,8.0,2023-11-07 08:00:00,2023,11,7,8
+320,Heading to a meeting downtown later this afternoon,Neutral,Facebook,USA,#books #work,43,15,3.0,2025-11-21 16:00:00,2025,11,21,16
+321,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,UK,#news #tech,49,15,4.0,2024-09-11 03:00:00,2024,9,11,3
+322,"Can't wait for the concert this weekend, counting down the hours",Excitement,Instagram,India,#gaming #sports #motivation,33,10,3.0,2023-05-10 07:00:00,2023,5,10,7
+323,"Can't believe how bad that experience was, never going back",Negative,Twitter,Nigeria,#work #books,27,8,3.0,2023-09-04 02:00:00,2023,9,4,2
+324,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,Germany,#news,75,22,11.0,2025-07-04 02:00:00,2025,7,4,2
+325,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,Australia,#news #sports,24,8,4.0,2025-09-10 06:00:00,2025,9,10,6
+326,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,USA,#music #news,298,111,48.0,2025-09-21 11:00:00,2025,9,21,11
+327,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Facebook,UK,#travel,21,7,3.0,2023-01-08 03:00:00,2023,1,8,3
+328,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,India,#art #health #tech,91,41,15.0,2025-06-19 02:00:00,2025,6,19,2
+329,Heading to a meeting downtown later this afternoon,Neutral,Instagram,USA,#love,120,29,11.0,2023-05-03 21:00:00,2023,5,3,21
+330,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,UK,#tech,78,29,4.0,2025-06-04 12:00:00,2025,6,4,12
+331,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,UK,#sports #travel,46,16,,2025-08-23 17:00:00,2025,8,23,17
+332,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,USA,#travel #food #health,63,25,6.0,2024-01-31 17:00:00,2024,1,31,17
+333,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Canada,#books #coffee,92,35,9.0,2023-08-01 02:00:00,2023,8,1,2
+334,"Traffic ruined my whole morning, this city needs better planning",Negative,Facebook,Australia,#coffee #work,52,18,4.0,2025-02-20 14:00:00,2025,2,20,14
+335,"Can't believe how bad that experience was, never going back",Negative,Twitter,USA,#music #sports,46,16,5.0,2023-03-16 20:00:00,2023,3,16,20
+336,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,India,#family #sports #nature,121,38,18.0,2024-09-26 10:00:00,2024,9,26,10
+337,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Germany,#gaming #art,50,19,9.0,2023-12-30 20:00:00,2023,12,30,20
+338,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,Australia,#gaming,21,5,1.0,2024-04-09 22:00:00,2024,4,9,22
+339,Surprise visit from an old friend made my whole week,Joy,Twitter,Germany,#news #coffee,49,19,3.0,2025-06-23 13:00:00,2025,6,23,13
+340,Heading to a meeting downtown later this afternoon,Neutral,Facebook,India,#health,43,15,4.0,2025-12-23 02:00:00,2025,12,23,2
+341,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Brazil,#food #gaming #fitness,72,23,11.0,2024-03-16 14:00:00,2024,3,16,14
+342,Rainy days like this make me a little nostalgic and sad,Sadness,Facebook,UK,#fashion #coffee,38,13,4.0,2023-11-15 21:00:00,2023,11,15,21
+343,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,UK,#art #music #work,104,36,9.0,2025-07-02 13:00:00,2025,7,2,13
+344,"Can't wait for the concert this weekend, counting down the hours",Excitement,Instagram,USA,#love #photography #nature,63,26,9.0,2024-03-28 19:00:00,2024,3,28,19
+345,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,India,#weekend,44,23,7.0,2023-08-07 12:00:00,2023,8,7,12
+346,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,UK,#weekend #love #coffee,167,69,20.0,2025-09-15 10:00:00,2025,9,15,10
+347,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,UK,#coffee #books,31,10,3.0,2025-12-21 22:00:00,2025,12,21,22
+348,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Australia,#food,44,17,6.0,2023-11-13 03:00:00,2023,11,13,3
+349,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,UK,#food,86,33,10.0,2023-06-23 10:00:00,2023,6,23,10
+350,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,UK,#food,50,15,6.0,2023-06-17 03:00:00,2023,6,17,3
+351,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#health #sports #news,103,30,10.0,2024-10-17 15:00:00,2024,10,17,15
+352,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,India,#motivation,69,24,11.0,2023-12-06 22:00:00,2023,12,6,22
+353,"Missing home a lot today, some days are just harder than others",Sadness,Instagram,UK,#art,41,16,5.0,2024-11-13 23:00:00,2024,11,13,23
+354,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,UK,#music #news #family,25,7,4.0,2025-04-11 05:00:00,2025,4,11,5
+355,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,USA,#work,28,9,5.0,2023-01-07 17:00:00,2023,1,7,17
+356,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,Germany,#books,155,59,21.0,2025-07-30 20:00:00,2025,7,30,20
+357,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,Japan,#fashion,57,20,6.0,2023-02-01 20:00:00,2023,2,1,20
+358,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,India,#travel #love #tech,120,50,19.0,2023-05-06 12:00:00,2023,5,6,12
+359,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Canada,#photography,113,32,16.0,2025-03-04 04:00:00,2025,3,4,4
+360,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Brazil,#nature #travel #health,71,33,16.0,2024-11-11 11:00:00,2024,11,11,11
+361,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,France,#work #fitness #music,16,4,2.0,2025-12-07 18:00:00,2025,12,7,18
+362,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,Canada,#travel,72,18,11.0,2024-09-13 14:00:00,2024,9,13,14
+363,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Nigeria,#art #motivation,43,15,6.0,2024-04-01 09:00:00,2024,4,1,9
+364,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,Nigeria,#travel #work #weekend,15,4,2.0,2025-01-02 05:00:00,2025,1,2,5
+365,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Germany,#gaming #coffee,47,16,5.0,2025-04-14 15:00:00,2025,4,14,15
+366,Furious about the delayed flight with zero updates from staff,Anger,Twitter,India,#nature,10,3,1.0,2025-01-04 10:00:00,2025,1,4,10
+367,Heading to a meeting downtown later this afternoon,Neutral,Instagram,USA,#food #gaming #fitness,49,17,7.0,2024-02-10 11:00:00,2024,2,10,11
+368,"Dancing around the kitchen, today is just a good day",Joy,Instagram,USA,#food,73,22,12.0,2025-11-16 22:00:00,2025,11,16,22
+369,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,India,#work,40,15,5.0,2023-11-27 00:00:00,2023,11,27,0
+370,"Grateful for the little things today, feeling really blessed",Gratitude,Facebook,India,#gaming #fitness,29,10,3.0,2024-01-15 05:00:00,2024,1,15,5
+371,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,India,#nature #coffee #food,73,30,8.0,2023-11-01 22:00:00,2023,11,1,22
+372,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,Canada,#travel #motivation #health,62,21,4.0,2023-11-25 22:00:00,2023,11,25,22
+373,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,Canada,#travel,79,24,15.0,2023-08-22 07:00:00,2023,8,22,7
+374,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Brazil,#travel #sports #gaming,86,23,8.0,2024-09-28 23:00:00,2024,9,28,23
+375,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,USA,#love #travel #books,23,8,4.0,2025-03-08 05:00:00,2025,3,8,5
+376,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,USA,#fitness,92,26,12.0,2024-04-15 01:00:00,2024,4,15,1
+377,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,Germany,#family #photography,34,10,4.0,2025-10-07 07:00:00,2025,10,7,7
+378,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Brazil,#family #motivation #weekend,33,12,4.0,2024-06-02 12:00:00,2024,6,2,12
+379,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,France,#art #gaming,18,5,2.0,2024-05-26 00:00:00,2024,5,26,0
+380,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Brazil,#books #food #family,94,40,8.0,2023-03-17 04:00:00,2023,3,17,4
+381,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Nigeria,#health #fitness,91,33,17.0,2025-09-16 18:00:00,2025,9,16,18
+382,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,UK,#news #weekend #photography,22,8,3.0,2023-06-12 14:00:00,2023,6,12,14
+383,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,India,#books #work,45,13,7.0,2023-06-30 14:00:00,2023,6,30,14
+384,"Can't believe how bad that experience was, never going back",Negative,Instagram,UK,#news #weekend #family,62,24,11.0,2025-10-21 23:00:00,2025,10,21,23
+385,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Canada,#love #family #art,33,12,3.0,2024-07-22 05:00:00,2024,7,22,5
+386,Surprise visit from an old friend made my whole week,Joy,Facebook,Japan,#motivation #sports #love,18,6,2.0,2023-03-16 21:00:00,2023,3,16,21
+387,"Dancing around the kitchen, today is just a good day",Joy,Instagram,UK,#music,26,9,3.0,2024-04-28 08:00:00,2024,4,28,8
+388,Heading to a meeting downtown later this afternoon,Neutral,Facebook,Canada,#fashion #sports #love,74,20,5.0,2024-10-08 22:00:00,2024,10,8,22
+389,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,UK,#sports #books #tech,30,8,3.0,2023-01-12 18:00:00,2023,1,12,18
+390,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,USA,#family #weekend #tech,45,13,6.0,2025-04-06 05:00:00,2025,4,6,5
+391,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,USA,#work #photography #news,104,38,10.0,2025-01-02 05:00:00,2025,1,2,5
+392,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#news,59,21,6.0,2023-01-13 13:00:00,2023,1,13,13
+393,"Can't wait for the concert this weekend, counting down the hours",Excitement,Instagram,Japan,#health,108,43,12.0,2024-11-08 12:00:00,2024,11,8,12
+394,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Instagram,India,#sports #weekend,93,28,19.0,2023-09-01 05:00:00,2023,9,1,5
+395,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,Brazil,#love #health,25,9,,2025-03-15 06:00:00,2025,3,15,6
+396,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,Australia,#art,54,19,8.0,2024-02-17 21:00:00,2024,2,17,21
+397,Surprise visit from an old friend made my whole week,Joy,Facebook,USA,#tech #love,73,22,8.0,2023-08-10 18:00:00,2023,8,10,18
+398,"Really disappointed with the service today, expected so much better",Negative,Twitter,USA,#sports,29,11,3.0,2024-07-08 04:00:00,2024,7,8,4
+399,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,Germany,#family,69,24,8.0,2024-04-30 17:00:00,2024,4,30,17
+400,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,UK,#fashion,62,20,9.0,2024-01-10 03:00:00,2024,1,10,3
+401,"Grateful for the little things today, feeling really blessed",Gratitude,Twitter,Nigeria,#nature #motivation,114,40,17.0,2025-08-19 10:00:00,2025,8,19,10
+402,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,USA,#photography #work,69,24,9.0,2024-12-11 00:00:00,2024,12,11,0
+403,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Australia,#work #nature #gaming,32,11,5.0,2024-06-17 15:00:00,2024,6,17,15
+404,Surprise visit from an old friend made my whole week,Joy,Twitter,Germany,#art #travel,56,18,10.0,2023-09-05 04:00:00,2023,9,5,4
+405,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,USA,#motivation #art #weekend,41,12,6.0,2024-09-14 05:00:00,2024,9,14,5
+406,"Traffic ruined my whole morning, this city needs better planning",Negative,Facebook,UK,#fashion #books,27,10,3.0,2023-01-28 04:00:00,2023,1,28,4
+407,"Really disappointed with the service today, expected so much better",Negative,Twitter,Japan,#fashion #love #news,44,14,6.0,2025-08-26 04:00:00,2025,8,26,4
+408,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,UK,#tech #family #fitness,20,6,3.0,2023-01-02 01:00:00,2023,1,2,1
+409,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,India,#coffee #family #sports,38,13,3.0,2025-02-04 13:00:00,2025,2,4,13
+410,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,India,#travel,23,9,,2024-01-14 20:00:00,2024,1,14,20
+411,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,UK,#photography #news #music,74,27,3.0,2025-02-26 07:00:00,2025,2,26,7
+412,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,Germany,#fitness #art,53,17,7.0,2024-02-01 18:00:00,2024,2,1,18
+413,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,Germany,#music #art,119,38,16.0,2023-01-29 13:00:00,2023,1,29,13
+414,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,UK,#art #tech,38,15,3.0,2025-11-04 06:00:00,2025,11,4,6
+415,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Brazil,#fitness,41,9,7.0,2025-04-18 01:00:00,2025,4,18,1
+416,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#travel,36,14,5.0,2023-02-19 18:00:00,2023,2,19,18
+417,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,USA,#music #gaming #coffee,33,8,6.0,2023-02-05 00:00:00,2023,2,5,0
+418,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Canada,#fashion,24,7,3.0,2024-08-03 10:00:00,2024,8,3,10
+419,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,France,#sports #travel #art,75,24,6.0,2025-11-13 00:00:00,2025,11,13,0
+420,Furious about the delayed flight with zero updates from staff,Anger,Facebook,USA,#photography #fitness,84,39,12.0,2024-09-24 18:00:00,2024,9,24,18
+421,"Can't believe how bad that experience was, never going back",Negative,Instagram,USA,#news #music,46,20,7.0,2023-01-12 23:00:00,2023,1,12,23
+422,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,India,#photography,91,35,9.0,2025-02-04 07:00:00,2025,2,4,7
+423,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Germany,#weekend,185,68,12.0,2024-04-13 07:00:00,2024,4,13,7
+424,Furious about the delayed flight with zero updates from staff,Anger,Twitter,USA,#sports #health #love,143,37,18.0,2024-11-30 13:00:00,2024,11,30,13
+425,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Instagram,UK,#books #news #photography,162,58,13.0,2024-01-19 12:00:00,2024,1,19,12
+426,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,Australia,#travel #health #love,13,4,2.0,2023-01-09 09:00:00,2023,1,9,9
+427,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,UK,#nature #weekend,16,5,2.0,2023-01-21 08:00:00,2023,1,21,8
+428,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,USA,#sports,54,19,10.0,2024-11-22 04:00:00,2024,11,22,4
+429,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,USA,#photography,43,14,2.0,2024-11-26 06:00:00,2024,11,26,6
+430,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,India,#nature #art #love,5,2,1.0,2023-12-20 14:00:00,2023,12,20,14
+431,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,India,#motivation #work #family,25,6,4.0,2023-04-01 17:00:00,2023,4,1,17
+432,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,Brazil,#photography #fitness,104,37,9.0,2025-04-26 18:00:00,2025,4,26,18
+433,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Canada,#weekend #tech,61,19,7.0,2023-06-15 12:00:00,2023,6,15,12
+434,Rainy days like this make me a little nostalgic and sad,Sadness,Facebook,Australia,#tech #fashion,35,12,4.0,2023-07-26 18:00:00,2023,7,26,18
+435,"Dancing around the kitchen, today is just a good day",Joy,Twitter,France,#fitness #coffee #weekend,16,6,1.0,2024-05-10 14:00:00,2024,5,10,14
+436,Surprise visit from an old friend made my whole week,Joy,Twitter,India,#travel #nature #music,31,9,4.0,2025-02-23 08:00:00,2025,2,23,8
+437,Surprise visit from an old friend made my whole week,Joy,Twitter,India,#motivation #family #love,67,24,5.0,2025-12-25 08:00:00,2025,12,25,8
+438,"Can't believe how bad that experience was, never going back",Negative,Instagram,Nigeria,#fitness #health #nature,48,16,6.0,2024-11-15 12:00:00,2024,11,15,12
+439,"Really disappointed with the service today, expected so much better",Negative,Instagram,UK,#motivation #weekend,153,48,22.0,2025-11-17 07:00:00,2025,11,17,7
+440,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Australia,#work #fitness #family,71,23,8.0,2024-12-15 18:00:00,2024,12,15,18
+441,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,Australia,#music #photography,47,16,4.0,2025-07-17 04:00:00,2025,7,17,4
+442,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#love,66,21,11.0,2023-07-12 01:00:00,2023,7,12,1
+443,Heading to a meeting downtown later this afternoon,Neutral,Instagram,India,#music #work #sports,103,36,15.0,2023-03-03 11:00:00,2023,3,3,11
+444,"Really disappointed with the service today, expected so much better",Negative,Twitter,USA,#fitness #gaming #books,19,6,1.0,2025-01-02 01:00:00,2025,1,2,1
+445,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#music,22,7,2.0,2025-12-03 04:00:00,2025,12,3,4
+446,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,India,#fashion,9,4,1.0,2025-03-17 09:00:00,2025,3,17,9
+447,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,UK,#news #travel #motivation,27,10,4.0,2024-01-11 00:00:00,2024,1,11,0
+448,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Germany,#gaming,34,11,4.0,2024-06-19 05:00:00,2024,6,19,5
+449,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,Nigeria,#family #travel,29,10,4.0,2023-05-03 13:00:00,2023,5,3,13
+450,"Really disappointed with the service today, expected so much better",Negative,Instagram,Germany,#work #news #art,59,18,6.0,2024-01-08 08:00:00,2024,1,8,8
+451,Heading to a meeting downtown later this afternoon,Neutral,Twitter,UK,#gaming #fashion,49,16,4.0,2025-01-17 21:00:00,2025,1,17,21
+452,Heading to a meeting downtown later this afternoon,Neutral,Facebook,UK,#fashion #gaming #tech,31,10,5.0,2023-07-02 02:00:00,2023,7,2,2
+453,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,UK,#sports #work #books,61,18,6.0,2024-06-11 17:00:00,2024,6,11,17
+454,"Really disappointed with the service today, expected so much better",Negative,Twitter,USA,#art #books #love,55,20,7.0,2023-11-14 14:00:00,2023,11,14,14
+455,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,Japan,#weekend #motivation,42,14,2.0,2024-06-21 15:00:00,2024,6,21,15
+456,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,India,#books #work,78,26,8.0,2025-04-16 16:00:00,2025,4,16,16
+457,Surprise visit from an old friend made my whole week,Joy,Facebook,USA,#food #sports #motivation,34,11,5.0,2025-08-26 01:00:00,2025,8,26,1
+458,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Brazil,#work #fashion #gaming,183,91,17.0,2024-03-24 19:00:00,2024,3,24,19
+459,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,UK,#work,30,10,5.0,2025-06-24 07:00:00,2025,6,24,7
+460,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,USA,#nature #gaming #fitness,54,13,1.0,2025-02-08 15:00:00,2025,2,8,15
+461,Heading to a meeting downtown later this afternoon,Neutral,Instagram,USA,#family #photography #nature,41,11,4.0,2025-10-06 07:00:00,2025,10,6,7
+462,Heading to a meeting downtown later this afternoon,Neutral,Twitter,Canada,#news #sports #motivation,50,19,6.0,2025-03-21 09:00:00,2025,3,21,9
+463,"Really disappointed with the service today, expected so much better",Negative,Facebook,Germany,#family,15,6,3.0,2024-08-26 16:00:00,2024,8,26,16
+464,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,USA,#work #health,12,4,1.0,2025-01-08 22:00:00,2025,1,8,22
+465,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Nigeria,#fashion,35,14,5.0,2023-12-14 21:00:00,2023,12,14,21
+466,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Brazil,#travel #books #tech,20,8,3.0,2025-01-07 17:00:00,2025,1,7,17
+467,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Brazil,#fashion #motivation #love,59,20,5.0,2025-02-15 12:00:00,2025,2,15,12
+468,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,USA,#music #tech #weekend,39,13,4.0,2024-10-30 12:00:00,2024,10,30,12
+469,"Angry that my order arrived broken again, third time this month",Anger,Twitter,USA,#fitness #music,10,4,1.0,2023-04-23 23:00:00,2023,4,23,23
+470,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Brazil,#fitness #nature,51,20,3.0,2024-07-21 04:00:00,2024,7,21,4
+471,"Dancing around the kitchen, today is just a good day",Joy,Twitter,UK,#photography #nature,85,31,9.0,2025-02-17 22:00:00,2025,2,17,22
+472,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Canada,#work,164,52,28.0,2023-08-05 15:00:00,2023,8,5,15
+473,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Australia,#work #family #news,71,24,10.0,2025-05-12 14:00:00,2025,5,12,14
+474,"Really disappointed with the service today, expected so much better",Negative,Twitter,USA,#family #nature,3,1,0.0,2025-07-11 14:00:00,2025,7,11,14
+475,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Germany,#fitness #travel #music,45,16,6.0,2024-08-12 19:00:00,2024,8,12,19
+476,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Japan,#tech,92,36,13.0,2025-11-21 16:00:00,2025,11,21,16
+477,"Really disappointed with the service today, expected so much better",Negative,Twitter,Australia,#nature #books,29,11,4.0,2025-07-28 02:00:00,2025,7,28,2
+478,Heading to a meeting downtown later this afternoon,Neutral,Instagram,India,#travel,24,9,2.0,2024-05-25 18:00:00,2024,5,25,18
+479,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Brazil,#sports #coffee,140,50,25.0,2025-08-26 17:00:00,2025,8,26,17
+480,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,India,#music #food,96,38,17.0,2025-10-18 21:00:00,2025,10,18,21
+481,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Australia,#love #fashion #family,42,16,6.0,2023-04-29 22:00:00,2023,4,29,22
+482,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Brazil,#music #tech #health,15,5,1.0,2025-12-28 22:00:00,2025,12,28,22
+483,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,Australia,#motivation #art #food,14,4,1.0,2023-01-06 01:00:00,2023,1,6,1
+484,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,UK,#gaming #coffee,54,20,6.0,2024-06-16 15:00:00,2024,6,16,15
+485,Heading to a meeting downtown later this afternoon,Neutral,Twitter,USA,#weekend #family #nature,26,9,3.0,2025-10-24 22:00:00,2025,10,24,22
+486,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,USA,#sports,40,13,2.0,2025-03-04 23:00:00,2025,3,4,23
+487,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,India,#weekend #food,59,29,8.0,2023-10-20 13:00:00,2023,10,20,13
+488,"Angry that my order arrived broken again, third time this month",Anger,Twitter,India,#weekend,21,6,4.0,2024-12-05 21:00:00,2024,12,5,21
+489,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Canada,#fitness #health #news,14,6,2.0,2023-08-24 21:00:00,2023,8,24,21
+490,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,UK,#fitness,48,15,4.0,2023-09-17 00:00:00,2023,9,17,0
+491,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Germany,#fitness #love,75,27,7.0,2025-09-25 21:00:00,2025,9,25,21
+492,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Instagram,Nigeria,#fitness #fashion #tech,77,37,10.0,2023-02-21 15:00:00,2023,2,21,15
+493,"Dancing around the kitchen, today is just a good day",Joy,Instagram,UK,#fashion,39,12,4.0,2025-11-19 13:00:00,2025,11,19,13
+494,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Australia,#art #photography,95,30,13.0,2024-05-11 04:00:00,2024,5,11,4
+495,"Grateful for the little things today, feeling really blessed",Gratitude,Instagram,Australia,#coffee #fashion,27,9,4.0,2023-03-12 22:00:00,2023,3,12,22
+496,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,India,#work #family,130,40,21.0,2025-05-11 07:00:00,2025,5,11,7
+497,"So thankful for my team, could not have shipped this without them",Gratitude,Twitter,USA,#health #gaming #fitness,46,18,3.0,2023-02-22 10:00:00,2023,2,22,10
+498,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Germany,#books,48,16,6.0,2023-12-23 07:00:00,2023,12,23,7
+499,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,Japan,#weekend,59,23,6.0,2023-09-21 23:00:00,2023,9,21,23
+500,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Australia,#music #food,56,16,6.0,2025-05-08 11:00:00,2025,5,8,11
+501,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Nigeria,#photography #motivation #gaming,19,5,3.0,2024-03-10 02:00:00,2024,3,10,2
+502,Furious about the delayed flight with zero updates from staff,Anger,Facebook,France,#love #news,12,4,2.0,2024-12-18 00:00:00,2024,12,18,0
+503,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,UK,#motivation #nature,27,7,5.0,2023-03-21 23:00:00,2023,3,21,23
+504,"So thankful for my team, could not have shipped this without them",Gratitude,Instagram,Canada,#fitness,44,19,6.0,2025-01-31 05:00:00,2025,1,31,5
+505,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,India,#weekend #gaming,128,35,15.0,2025-02-17 18:00:00,2025,2,17,18
+506,"Dancing around the kitchen, today is just a good day",Joy,Instagram,France,#health #love #news,42,13,5.0,2023-11-09 00:00:00,2023,11,9,0
+507,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Twitter,USA,#health,25,9,1.0,2025-08-22 21:00:00,2025,8,22,21
+508,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,India,#news #tech #music,18,6,3.0,2024-05-29 15:00:00,2024,5,29,15
+509,"Angry that my order arrived broken again, third time this month",Anger,Instagram,Brazil,#tech #music,33,9,4.0,2024-12-31 05:00:00,2024,12,31,5
+510,Heading to a meeting downtown later this afternoon,Neutral,Twitter,UK,#sports #photography,21,9,3.0,2023-07-18 21:00:00,2023,7,18,21
+511,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Germany,#coffee #art #food,13,4,2.0,2025-10-18 07:00:00,2025,10,18,7
+512,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,UK,#family,38,13,3.0,2023-09-28 23:00:00,2023,9,28,23
+513,Heading to a meeting downtown later this afternoon,Neutral,Twitter,France,#tech,38,13,3.0,2024-11-16 14:00:00,2024,11,16,14
+514,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,Nigeria,#sports #fitness #tech,36,14,7.0,2023-04-09 10:00:00,2023,4,9,10
+515,Heading to a meeting downtown later this afternoon,Neutral,Twitter,UK,#news,10,4,1.0,2023-02-18 01:00:00,2023,2,18,1
+516,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Germany,#photography #travel,55,17,5.0,2023-05-19 06:00:00,2023,5,19,6
+517,"Can't believe how bad that experience was, never going back",Negative,Twitter,UK,#coffee #family,59,20,7.0,2025-10-29 01:00:00,2025,10,29,1
+518,"Missing home a lot today, some days are just harder than others",Sadness,Instagram,Canada,#fitness,177,60,29.0,2023-08-19 20:00:00,2023,8,19,20
+519,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Canada,#news #health #music,57,22,9.0,2025-08-21 02:00:00,2025,8,21,2
+520,"Dancing around the kitchen, today is just a good day",Joy,Facebook,Brazil,#news #gaming,100,29,6.0,2024-09-27 02:00:00,2024,9,27,2
+521,"Grateful for the little things today, feeling really blessed",Gratitude,Facebook,USA,#love #nature #motivation,19,9,4.0,2023-04-08 02:00:00,2023,4,8,2
+522,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,USA,#love #health,115,36,18.0,2024-04-28 23:00:00,2024,4,28,23
+523,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Australia,#tech #motivation #sports,58,20,7.0,2024-06-08 23:00:00,2024,6,8,23
+524,Surprise visit from an old friend made my whole week,Joy,Instagram,Canada,#fashion #news #health,85,25,6.0,2023-10-20 17:00:00,2023,10,20,17
+525,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,India,#love #art,36,10,6.0,2024-10-23 01:00:00,2024,10,23,1
+526,"Dancing around the kitchen, today is just a good day",Joy,Twitter,USA,#coffee #gaming,30,9,4.0,2025-07-31 12:00:00,2025,7,31,12
+527,"Dancing around the kitchen, today is just a good day",Joy,Facebook,UK,#family #health,20,6,1.0,2025-08-25 22:00:00,2025,8,25,22
+528,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,Brazil,#motivation #love #photography,94,31,10.0,2024-07-29 02:00:00,2024,7,29,2
+529,"Really disappointed with the service today, expected so much better",Negative,Instagram,USA,#travel #music #family,56,17,14.0,2025-09-05 19:00:00,2025,9,5,19
+530,"Dancing around the kitchen, today is just a good day",Joy,Twitter,UK,#love,59,23,7.0,2025-10-07 00:00:00,2025,10,7,0
+531,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,Japan,#work #love,109,34,10.0,2023-04-07 19:00:00,2023,4,7,19
+532,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#family #gaming #coffee,108,33,9.0,2024-11-26 13:00:00,2024,11,26,13
+533,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Australia,#work #photography,47,16,9.0,2025-04-26 21:00:00,2025,4,26,21
+534,"Missing home a lot today, some days are just harder than others",Sadness,Instagram,UK,#photography #books #weekend,181,72,28.0,2023-01-18 09:00:00,2023,1,18,9
+535,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,Brazil,#news,56,20,10.0,2024-10-22 18:00:00,2024,10,22,18
+536,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Australia,#health #gaming,25,9,3.0,2025-09-27 20:00:00,2025,9,27,20
+537,"Really disappointed with the service today, expected so much better",Negative,Instagram,Nigeria,#news,50,14,9.0,2023-10-21 07:00:00,2023,10,21,7
+538,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#fitness #motivation #work,10,3,1.0,2025-07-27 15:00:00,2025,7,27,15
+539,"Really disappointed with the service today, expected so much better",Negative,Twitter,India,#fashion #books,51,15,6.0,2025-10-19 11:00:00,2025,10,19,11
+540,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,Germany,#tech #fashion,50,21,7.0,2024-11-26 10:00:00,2024,11,26,10
+541,"Grateful for the little things today, feeling really blessed",Gratitude,Facebook,UK,#sports,53,20,9.0,2024-11-20 19:00:00,2024,11,20,19
+542,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#news #family #books,93,29,12.0,2024-08-08 05:00:00,2024,8,8,5
+543,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,USA,#health #fashion #photography,29,9,3.0,2024-03-23 02:00:00,2024,3,23,2
+544,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,Japan,#food #music #gaming,33,10,4.0,2024-05-10 11:00:00,2024,5,10,11
+545,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,Australia,#food #tech,41,13,2.0,2024-07-26 19:00:00,2024,7,26,19
+546,Heading to a meeting downtown later this afternoon,Neutral,Twitter,Canada,#news #gaming,80,30,2.0,2024-06-11 03:00:00,2024,6,11,3
+547,"Can't believe how bad that experience was, never going back",Negative,Twitter,Australia,#nature,7,2,1.0,2025-06-23 08:00:00,2025,6,23,8
+548,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,India,#weekend #motivation,29,13,3.0,2025-04-22 16:00:00,2025,4,22,16
+549,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,India,#tech,28,12,3.0,2024-01-16 11:00:00,2024,1,16,11
+550,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,India,#art #fashion #photography,144,60,22.0,2024-07-15 14:00:00,2024,7,15,14
+551,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Canada,#motivation #love,145,56,26.0,2023-08-24 12:00:00,2023,8,24,12
+552,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,USA,#sports,30,10,4.0,2023-07-12 19:00:00,2023,7,12,19
+553,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Nigeria,#coffee #fitness #nature,12,5,2.0,2024-02-08 21:00:00,2024,2,8,21
+554,"So frustrated with how that meeting went, nothing got resolved",Anger,Facebook,Germany,#family #health #photography,12,4,2.0,2023-03-05 10:00:00,2023,3,5,10
+555,Heading to a meeting downtown later this afternoon,Neutral,Twitter,UK,#nature,79,34,10.0,2025-07-24 10:00:00,2025,7,24,10
+556,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,Canada,#fashion #photography #tech,10,4,1.0,2023-05-19 06:00:00,2023,5,19,6
+557,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#photography,41,15,3.0,2023-12-24 10:00:00,2023,12,24,10
+558,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,France,#fitness #weekend,113,40,,2023-10-03 20:00:00,2023,10,3,20
+559,"Can't believe how bad that experience was, never going back",Negative,Instagram,Nigeria,#work #gaming,23,10,1.0,2023-08-15 12:00:00,2023,8,15,12
+560,"Angry that my order arrived broken again, third time this month",Anger,Instagram,Nigeria,#travel,66,18,6.0,2024-02-07 16:00:00,2024,2,7,16
+561,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,UK,#love #music,30,13,4.0,2025-02-26 10:00:00,2025,2,26,10
+562,"Grateful for the little things today, feeling really blessed",Gratitude,Twitter,USA,#travel #tech,27,9,,2025-09-04 16:00:00,2025,9,4,16
+563,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,USA,#fashion #work,19,5,2.0,2023-07-26 17:00:00,2023,7,26,17
+564,Surprise visit from an old friend made my whole week,Joy,Instagram,USA,#fitness #food,120,37,23.0,2023-09-19 12:00:00,2023,9,19,12
+565,"Really disappointed with the service today, expected so much better",Negative,Instagram,USA,#motivation #art,166,44,27.0,2024-05-29 22:00:00,2024,5,29,22
+566,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,USA,#coffee #health,54,21,5.0,2023-12-16 21:00:00,2023,12,16,21
+567,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,France,#fitness #sports #tech,85,25,9.0,2025-05-25 03:00:00,2025,5,25,3
+568,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,USA,#news,42,15,3.0,2023-09-02 05:00:00,2023,9,2,5
+569,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,USA,#sports #health #fitness,7,3,1.0,2024-03-16 22:00:00,2024,3,16,22
+570,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Brazil,#motivation #coffee,52,16,6.0,2024-08-20 09:00:00,2024,8,20,9
+571,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Canada,#health #photography #sports,6,2,0.0,2024-02-22 07:00:00,2024,2,22,7
+572,Surprise visit from an old friend made my whole week,Joy,Facebook,Germany,#weekend #health,22,6,3.0,2024-11-06 19:00:00,2024,11,6,19
+573,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Canada,#motivation,64,21,9.0,2025-05-25 14:00:00,2025,5,25,14
+574,Furious about the delayed flight with zero updates from staff,Anger,Instagram,Nigeria,#family #sports #fitness,107,51,17.0,2024-08-05 03:00:00,2024,8,5,3
+575,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,Canada,#work #sports #tech,40,16,5.0,2024-05-15 02:00:00,2024,5,15,2
+576,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,India,#fashion,122,41,13.0,2025-11-08 19:00:00,2025,11,8,19
+577,"Dancing around the kitchen, today is just a good day",Joy,Facebook,Australia,#books #travel,16,5,3.0,2025-12-11 18:00:00,2025,12,11,18
+578,Surprise visit from an old friend made my whole week,Joy,Instagram,India,#food #travel #work,152,53,18.0,2025-12-25 08:00:00,2025,12,25,8
+579,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,UK,#gaming #food,83,30,12.0,2023-01-19 20:00:00,2023,1,19,20
+580,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,India,#art #photography #sports,6,2,1.0,2025-07-05 03:00:00,2025,7,5,3
+581,Surprise visit from an old friend made my whole week,Joy,Instagram,USA,#health #art #fitness,15,6,2.0,2025-09-11 20:00:00,2025,9,11,20
+582,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,Germany,#gaming #tech #photography,63,19,4.0,2025-05-31 01:00:00,2025,5,31,1
+583,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,UK,#love #books,26,8,3.0,2025-03-31 15:00:00,2025,3,31,15
+584,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,USA,#health #news,30,11,2.0,2024-02-05 20:00:00,2024,2,5,20
+585,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,UK,#books #fitness #weekend,40,12,4.0,2025-03-05 14:00:00,2025,3,5,14
+586,"Can't believe how bad that experience was, never going back",Negative,Instagram,Brazil,#tech,125,48,21.0,2024-09-26 18:00:00,2024,9,26,18
+587,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,UK,#tech #motivation #news,19,7,2.0,2025-06-29 08:00:00,2025,6,29,8
+588,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Australia,#art #work,87,22,13.0,2024-01-20 06:00:00,2024,1,20,6
+589,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Brazil,#fitness,23,8,4.0,2025-03-24 06:00:00,2025,3,24,6
+590,"Dancing around the kitchen, today is just a good day",Joy,Twitter,USA,#photography #travel,156,41,19.0,2025-05-08 02:00:00,2025,5,8,2
+591,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,Germany,#gaming #books,76,29,12.0,2025-07-02 06:00:00,2025,7,2,6
+592,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,UK,#motivation,25,8,4.0,2023-07-08 05:00:00,2023,7,8,5
+593,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,USA,#sports #books #motivation,12,5,1.0,2025-08-03 18:00:00,2025,8,3,18
+594,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Australia,#sports,39,16,6.0,2023-08-26 05:00:00,2023,8,26,5
+595,Heading to a meeting downtown later this afternoon,Neutral,Twitter,Nigeria,#family,22,7,4.0,2025-10-23 03:00:00,2025,10,23,3
+596,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,UK,#coffee #news #fashion,61,15,6.0,2023-02-12 17:00:00,2023,2,12,17
+597,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Canada,#travel,9,3,1.0,2023-09-02 12:00:00,2023,9,2,12
+598,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,UK,#fitness,15,4,1.0,2024-10-28 05:00:00,2024,10,28,5
+599,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Facebook,Canada,#news #coffee #sports,48,21,8.0,2024-08-17 16:00:00,2024,8,17,16
+600,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Canada,#motivation #family,34,12,6.0,2025-01-23 05:00:00,2025,1,23,5
+601,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,Canada,#nature #fashion,45,18,4.0,2024-03-17 18:00:00,2024,3,17,18
+602,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Canada,#music #fashion #motivation,113,38,4.0,2023-01-04 00:00:00,2023,1,4,0
+603,"Traffic ruined my whole morning, this city needs better planning",Negative,Facebook,USA,#fashion #gaming #books,64,22,6.0,2024-11-07 14:00:00,2024,11,7,14
+604,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,Australia,#art,148,52,21.0,2024-07-13 14:00:00,2024,7,13,14
+605,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,Australia,#music,53,21,6.0,2024-07-10 08:00:00,2024,7,10,8
+606,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,Australia,#family,56,20,7.0,2024-02-17 16:00:00,2024,2,17,16
+607,"Dancing around the kitchen, today is just a good day",Joy,Facebook,USA,#tech #work,26,8,3.0,2025-09-02 09:00:00,2025,9,2,9
+608,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,India,#food #work #health,30,13,5.0,2025-05-17 15:00:00,2025,5,17,15
+609,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,India,#tech #gaming #love,23,8,3.0,2023-07-18 05:00:00,2023,7,18,5
+610,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,USA,#nature #motivation,19,6,3.0,2023-02-12 13:00:00,2023,2,12,13
+611,"Really disappointed with the service today, expected so much better",Negative,Instagram,USA,#music #books #fashion,135,28,17.0,2023-07-18 18:00:00,2023,7,18,18
+612,Rainy days like this make me a little nostalgic and sad,Sadness,Instagram,India,#love #books,37,14,5.0,2023-02-23 23:00:00,2023,2,23,23
+613,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Facebook,Australia,#love #work,11,4,2.0,2025-02-15 08:00:00,2025,2,15,8
+614,Surprise visit from an old friend made my whole week,Joy,Facebook,USA,#fitness,71,25,6.0,2024-11-10 11:00:00,2024,11,10,11
+615,"Can't believe how bad that experience was, never going back",Negative,Twitter,Brazil,#family #food,47,16,6.0,2024-05-21 11:00:00,2024,5,21,11
+616,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,Canada,#love,190,61,29.0,2024-10-09 20:00:00,2024,10,9,20
+617,"Angry that my order arrived broken again, third time this month",Anger,Instagram,Germany,#coffee #food #love,177,59,29.0,2025-06-04 23:00:00,2025,6,4,23
+618,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,India,#travel #art #coffee,16,6,2.0,2025-06-29 15:00:00,2025,6,29,15
+619,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,India,#love #weekend #news,38,15,3.0,2024-04-20 19:00:00,2024,4,20,19
+620,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Canada,#health #family #books,18,6,2.0,2024-10-10 02:00:00,2024,10,10,2
+621,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Nigeria,#fashion #music,28,11,3.0,2024-09-23 18:00:00,2024,9,23,18
+622,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,India,#motivation,47,16,6.0,2025-11-05 19:00:00,2025,11,5,19
+623,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,India,#motivation #art #photography,50,16,6.0,2025-04-13 17:00:00,2025,4,13,17
+624,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Canada,#family #fitness,101,36,8.0,2023-12-11 14:00:00,2023,12,11,14
+625,"Can't believe how bad that experience was, never going back",Negative,Facebook,Australia,#music #news #art,46,13,3.0,2025-08-29 21:00:00,2025,8,29,21
+626,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#photography #nature,35,13,1.0,2024-03-11 15:00:00,2024,3,11,15
+627,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,India,#photography #art #love,104,28,0.0,2025-04-09 20:00:00,2025,4,9,20
+628,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,India,#sports #photography #books,14,4,,2025-12-06 04:00:00,2025,12,6,4
+629,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,Nigeria,#health,77,19,16.0,2025-06-04 15:00:00,2025,6,4,15
+630,"Traffic ruined my whole morning, this city needs better planning",Negative,Facebook,India,#love #food #family,33,11,6.0,2023-04-28 10:00:00,2023,4,28,10
+631,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,India,#photography #coffee,27,12,2.0,2023-08-14 20:00:00,2023,8,14,20
+632,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,Japan,#books #music #motivation,39,13,5.0,2025-05-21 21:00:00,2025,5,21,21
+633,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,India,#tech #news #nature,18,7,1.0,2023-05-16 20:00:00,2023,5,16,20
+634,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#news #art #weekend,59,28,4.0,2023-01-13 05:00:00,2023,1,13,5
+635,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Twitter,USA,#nature #motivation #music,40,15,3.0,2023-10-10 11:00:00,2023,10,10,11
+636,"Dancing around the kitchen, today is just a good day",Joy,Twitter,USA,#gaming #love #work,10,3,1.0,2024-06-16 00:00:00,2024,6,16,0
+637,"Dancing around the kitchen, today is just a good day",Joy,Instagram,USA,#sports #health,64,20,7.0,2023-05-21 23:00:00,2023,5,21,23
+638,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,India,#family,42,15,5.0,2023-06-17 06:00:00,2023,6,17,6
+639,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Germany,#gaming #fitness,138,44,20.0,2024-01-07 14:00:00,2024,1,7,14
+640,Surprise visit from an old friend made my whole week,Joy,Facebook,Australia,#news,12,4,1.0,2024-10-17 11:00:00,2024,10,17,11
+641,"Really disappointed with the service today, expected so much better",Negative,Instagram,USA,#fashion,25,10,3.0,2024-08-19 21:00:00,2024,8,19,21
+642,"So frustrated with how that meeting went, nothing got resolved",Anger,Facebook,Canada,#photography #coffee #health,43,17,3.0,2025-05-23 19:00:00,2025,5,23,19
+643,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,USA,#work #love,36,10,2.0,2025-12-09 18:00:00,2025,12,9,18
+644,Heading to a meeting downtown later this afternoon,Neutral,Twitter,Japan,#love #weekend,35,11,2.0,2023-02-06 15:00:00,2023,2,6,15
+645,"Can't wait for the concert this weekend, counting down the hours",Excitement,Instagram,USA,#nature #fashion #tech,251,82,37.0,2025-01-23 02:00:00,2025,1,23,2
+646,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Facebook,Canada,#family #health,51,19,5.0,2023-06-29 22:00:00,2023,6,29,22
+647,Heading to a meeting downtown later this afternoon,Neutral,Twitter,UK,#photography,31,13,1.0,2024-01-30 01:00:00,2024,1,30,1
+648,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Canada,#news #nature #tech,14,7,2.0,2024-01-11 10:00:00,2024,1,11,10
+649,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,India,#music #sports,48,16,3.0,2025-02-06 09:00:00,2025,2,6,9
+650,"Really disappointed with the service today, expected so much better",Negative,Twitter,Australia,#nature #gaming #art,14,5,3.0,2023-10-08 09:00:00,2023,10,8,9
+651,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,USA,#nature #art,19,7,2.0,2025-09-06 23:00:00,2025,9,6,23
+652,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,Nigeria,#photography #health #work,16,5,2.0,2024-02-24 05:00:00,2024,2,24,5
+653,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,India,#tech #fashion,130,45,21.0,2025-06-11 13:00:00,2025,6,11,13
+654,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,Australia,#food #fitness,11,4,1.0,2025-11-08 05:00:00,2025,11,8,5
+655,"Dancing around the kitchen, today is just a good day",Joy,Facebook,Brazil,#coffee #books,61,13,8.0,2024-07-13 21:00:00,2024,7,13,21
+656,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,France,#gaming #travel,56,20,8.0,2023-04-21 17:00:00,2023,4,21,17
+657,Surprise visit from an old friend made my whole week,Joy,Facebook,USA,#work #health,44,15,5.0,2025-02-07 09:00:00,2025,2,7,9
+658,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,UK,#art #family,18,7,2.0,2024-04-08 01:00:00,2024,4,8,1
+659,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,UK,#work,111,39,7.0,2024-01-06 03:00:00,2024,1,6,3
+660,"Really disappointed with the service today, expected so much better",Negative,Twitter,UK,#fitness #weekend,16,5,2.0,2024-05-15 05:00:00,2024,5,15,5
+661,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Canada,#coffee #fitness,105,35,11.0,2023-11-25 09:00:00,2023,11,25,9
+662,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,France,#sports #health,66,16,9.0,2023-11-03 21:00:00,2023,11,3,21
+663,"Really disappointed with the service today, expected so much better",Negative,Twitter,France,#fashion,117,34,18.0,2025-12-19 02:00:00,2025,12,19,2
+664,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,India,#fitness #nature #tech,41,16,6.0,2023-11-01 13:00:00,2023,11,1,13
+665,"Can't believe how bad that experience was, never going back",Negative,Twitter,Canada,#news,36,12,5.0,2024-05-17 08:00:00,2024,5,17,8
+666,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Brazil,#books #fitness,47,19,7.0,2025-02-21 01:00:00,2025,2,21,1
+667,Heading to a meeting downtown later this afternoon,Neutral,Facebook,Japan,#books #travel,124,31,18.0,2023-08-30 14:00:00,2023,8,30,14
+668,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,USA,#photography,50,17,9.0,2024-11-07 16:00:00,2024,11,7,16
+669,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,India,#travel #nature,14,5,2.0,2025-09-07 23:00:00,2025,9,7,23
+670,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Brazil,#health #art,97,39,12.0,2025-06-09 12:00:00,2025,6,9,12
+671,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,UK,#photography,35,13,6.0,2023-02-01 07:00:00,2023,2,1,7
+672,"Grateful for the little things today, feeling really blessed",Gratitude,Instagram,India,#art #gaming #weekend,4,2,0.0,2024-03-19 20:00:00,2024,3,19,20
+673,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Facebook,France,#news,17,7,1.0,2023-01-01 05:00:00,2023,1,1,5
+674,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,France,#tech #gaming,132,44,18.0,2024-10-26 16:00:00,2024,10,26,16
+675,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,Nigeria,#coffee,89,37,10.0,2023-12-23 22:00:00,2023,12,23,22
+676,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,Germany,#coffee,64,19,5.0,2025-09-05 00:00:00,2025,9,5,0
+677,"Really disappointed with the service today, expected so much better",Negative,Facebook,UK,#nature #fitness #photography,77,23,11.0,2023-07-12 22:00:00,2023,7,12,22
+678,"Dancing around the kitchen, today is just a good day",Joy,Instagram,UK,#photography,12,5,2.0,2025-07-21 04:00:00,2025,7,21,4
+679,Surprise visit from an old friend made my whole week,Joy,Twitter,Canada,#photography,22,6,1.0,2024-01-10 11:00:00,2024,1,10,11
+680,"Really disappointed with the service today, expected so much better",Negative,Twitter,Canada,#art #nature,42,16,7.0,2025-10-04 06:00:00,2025,10,4,6
+681,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,India,#coffee,84,30,2.0,2023-08-07 03:00:00,2023,8,7,3
+682,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Canada,#love,16,6,2.0,2023-10-22 16:00:00,2023,10,22,16
+683,"Dancing around the kitchen, today is just a good day",Joy,Twitter,India,#travel #photography,31,11,6.0,2024-01-20 11:00:00,2024,1,20,11
+684,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,Australia,#work,64,23,7.0,2025-12-15 12:00:00,2025,12,15,12
+685,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,UK,#photography #family,34,13,4.0,2025-03-14 11:00:00,2025,3,14,11
+686,"Really disappointed with the service today, expected so much better",Negative,Twitter,UK,#fitness,40,13,6.0,2025-06-12 17:00:00,2025,6,12,17
+687,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#coffee #tech #news,36,11,2.0,2024-08-28 23:00:00,2024,8,28,23
+688,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,USA,#photography #art,21,8,3.0,2025-05-20 12:00:00,2025,5,20,12
+689,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Brazil,#nature #music,111,39,14.0,2024-11-17 03:00:00,2024,11,17,3
+690,Furious about the delayed flight with zero updates from staff,Anger,Instagram,India,#coffee #tech,97,32,19.0,2024-12-31 07:00:00,2024,12,31,7
+691,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,USA,#motivation #family,71,25,5.0,2025-07-05 11:00:00,2025,7,5,11
+692,"So frustrated with how that meeting went, nothing got resolved",Anger,Facebook,Australia,#gaming #art #work,61,26,6.0,2025-12-12 02:00:00,2025,12,12,2
+693,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,Canada,#fitness,10,3,1.0,2024-09-22 05:00:00,2024,9,22,5
+694,"So thankful for my team, could not have shipped this without them",Gratitude,Twitter,USA,#food #sports,11,4,1.0,2024-04-28 04:00:00,2024,4,28,4
+695,Heading to a meeting downtown later this afternoon,Neutral,Facebook,UK,#work #tech #family,52,14,9.0,2024-12-16 23:00:00,2024,12,16,23
+696,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,USA,#news #books #work,45,16,5.0,2025-03-22 09:00:00,2025,3,22,9
+697,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Canada,#fashion #coffee #art,40,15,4.0,2025-12-16 21:00:00,2025,12,16,21
+698,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,UK,#health #news,35,14,3.0,2025-02-04 13:00:00,2025,2,4,13
+699,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,USA,#nature,117,42,11.0,2025-11-11 12:00:00,2025,11,11,12
+700,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,USA,#nature,148,59,15.0,2025-03-12 22:00:00,2025,3,12,22
+701,Furious about the delayed flight with zero updates from staff,Anger,Twitter,Canada,#fashion #motivation #photography,75,29,5.0,2025-11-08 16:00:00,2025,11,8,16
+702,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#love #travel,27,11,3.0,2025-04-02 05:00:00,2025,4,2,5
+703,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,Brazil,#gaming #food #travel,70,28,7.0,2025-08-27 06:00:00,2025,8,27,6
+704,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Facebook,USA,#nature,9,4,1.0,2023-07-28 15:00:00,2023,7,28,15
+705,Surprise visit from an old friend made my whole week,Joy,Twitter,Canada,#tech,34,12,4.0,2025-12-22 00:00:00,2025,12,22,0
+706,"Dancing around the kitchen, today is just a good day",Joy,Instagram,India,#gaming #weekend,12,3,2.0,2024-01-18 03:00:00,2024,1,18,3
+707,"Can't believe how bad that experience was, never going back",Negative,Instagram,India,#health #books,45,17,4.0,2025-05-23 01:00:00,2025,5,23,1
+708,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,USA,#fitness,73,28,8.0,2024-03-05 17:00:00,2024,3,5,17
+709,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Germany,#tech,166,71,34.0,2024-05-16 10:00:00,2024,5,16,10
+710,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,Nigeria,#photography,142,59,29.0,2025-03-30 00:00:00,2025,3,30,0
+711,"Really disappointed with the service today, expected so much better",Negative,Facebook,USA,#motivation #fashion,6,3,0.0,2024-08-14 17:00:00,2024,8,14,17
+712,"Really disappointed with the service today, expected so much better",Negative,Instagram,USA,#books,14,5,1.0,2025-02-23 15:00:00,2025,2,23,15
+713,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,Nigeria,#fitness #health,17,6,1.0,2023-03-28 17:00:00,2023,3,28,17
+714,Surprise visit from an old friend made my whole week,Joy,Facebook,Canada,#nature #love #books,101,28,16.0,2025-07-01 03:00:00,2025,7,1,3
+715,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,USA,#news #fashion #art,13,5,1.0,2024-03-23 20:00:00,2024,3,23,20
+716,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,USA,#sports #gaming,22,7,3.0,2025-05-13 04:00:00,2025,5,13,4
+717,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Canada,#sports,36,13,7.0,2023-11-09 13:00:00,2023,11,9,13
+718,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Australia,#nature #news #coffee,54,19,6.0,2024-10-14 13:00:00,2024,10,14,13
+719,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,Canada,#work #tech,115,43,17.0,2024-10-06 05:00:00,2024,10,6,5
+720,"Can't believe how bad that experience was, never going back",Negative,Facebook,Japan,#love #motivation #music,49,17,7.0,2023-06-03 09:00:00,2023,6,3,9
+721,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,India,#sports,78,31,8.0,2024-06-03 01:00:00,2024,6,3,1
+722,"Really disappointed with the service today, expected so much better",Negative,Twitter,UK,#fashion #art #travel,10,2,2.0,2024-11-26 11:00:00,2024,11,26,11
+723,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,India,#sports,43,15,4.0,2025-07-04 16:00:00,2025,7,4,16
+724,Heading to a meeting downtown later this afternoon,Neutral,Facebook,UK,#motivation #music,78,32,14.0,2025-08-29 07:00:00,2025,8,29,7
+725,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#news,120,53,12.0,2024-02-26 12:00:00,2024,2,26,12
+726,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#books #news #art,53,20,5.0,2024-12-05 22:00:00,2024,12,5,22
+727,Heading to a meeting downtown later this afternoon,Neutral,Twitter,UK,#books #news,8,3,1.0,2023-07-11 05:00:00,2023,7,11,5
+728,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Australia,#photography,53,19,4.0,2025-09-07 06:00:00,2025,9,7,6
+729,Surprise visit from an old friend made my whole week,Joy,Instagram,USA,#nature #tech #gaming,57,20,6.0,2025-08-08 02:00:00,2025,8,8,2
+730,"Angry that my order arrived broken again, third time this month",Anger,Instagram,India,#books #fashion,15,6,0.0,2025-12-29 13:00:00,2025,12,29,13
+731,Heading to a meeting downtown later this afternoon,Neutral,Twitter,Canada,#health #motivation #food,15,5,2.0,2024-06-16 04:00:00,2024,6,16,4
+732,Furious about the delayed flight with zero updates from staff,Anger,Twitter,Canada,#work #fashion #coffee,18,6,2.0,2024-01-29 20:00:00,2024,1,29,20
+733,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Germany,#travel #fashion #gaming,65,21,10.0,2025-04-09 06:00:00,2025,4,9,6
+734,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Germany,#photography #love,117,34,16.0,2025-03-03 15:00:00,2025,3,3,15
+735,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,Australia,#art,58,22,5.0,2023-08-21 04:00:00,2023,8,21,4
+736,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,USA,#family,107,38,11.0,2024-08-14 07:00:00,2024,8,14,7
+737,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,India,#art #coffee #health,38,13,4.0,2024-12-05 04:00:00,2024,12,5,4
+738,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Canada,#art,25,8,4.0,2024-05-13 13:00:00,2024,5,13,13
+739,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,UK,#music #nature #travel,60,23,5.0,2024-02-11 00:00:00,2024,2,11,0
+740,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,USA,#fitness #work #news,49,19,4.0,2023-09-20 01:00:00,2023,9,20,1
+741,"Really disappointed with the service today, expected so much better",Negative,Twitter,USA,#music #sports #books,20,6,1.0,2024-03-26 12:00:00,2024,3,26,12
+742,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,India,#tech #motivation,47,13,3.0,2023-09-27 13:00:00,2023,9,27,13
+743,"So thankful for my team, could not have shipped this without them",Gratitude,Facebook,India,#photography #coffee #family,32,13,4.0,2023-11-25 07:00:00,2023,11,25,7
+744,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,USA,#coffee,31,9,4.0,2023-07-22 10:00:00,2023,7,22,10
+745,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,Brazil,#nature,39,15,7.0,2024-02-17 09:00:00,2024,2,17,9
+746,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Nigeria,#family #food #coffee,84,36,14.0,2024-11-22 18:00:00,2024,11,22,18
+747,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,USA,#sports #photography #art,26,11,6.0,2024-02-18 10:00:00,2024,2,18,10
+748,Surprise visit from an old friend made my whole week,Joy,Twitter,Nigeria,#art,148,57,17.0,2023-06-05 20:00:00,2023,6,5,20
+749,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,USA,#travel #news #art,91,35,10.0,2025-05-27 05:00:00,2025,5,27,5
+750,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,Nigeria,#fitness,43,20,3.0,2024-04-17 04:00:00,2024,4,17,4
+751,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Japan,#news #books #health,35,8,,2024-10-01 09:00:00,2024,10,1,9
+752,"Dancing around the kitchen, today is just a good day",Joy,Twitter,USA,#nature #fitness #tech,29,9,4.0,2024-07-27 01:00:00,2024,7,27,1
+753,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,Germany,#health #books,6,2,1.0,2024-07-08 16:00:00,2024,7,8,16
+754,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,France,#fitness #food,33,11,2.0,2024-04-24 09:00:00,2024,4,24,9
+755,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Nigeria,#fitness #photography #health,12,5,2.0,2025-04-07 08:00:00,2025,4,7,8
+756,"Really disappointed with the service today, expected so much better",Negative,Twitter,France,#art,7,2,1.0,2025-07-25 12:00:00,2025,7,25,12
+757,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Canada,#photography #work,13,5,2.0,2025-09-16 01:00:00,2025,9,16,1
+758,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,USA,#photography,73,25,7.0,2024-04-30 09:00:00,2024,4,30,9
+759,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,Brazil,#health,91,29,15.0,2024-01-09 23:00:00,2024,1,9,23
+760,"Really disappointed with the service today, expected so much better",Negative,Instagram,Canada,#weekend,34,11,7.0,2023-04-01 15:00:00,2023,4,1,15
+761,"So thankful for my team, could not have shipped this without them",Gratitude,Instagram,Canada,#art #motivation #weekend,16,6,1.0,2024-04-29 13:00:00,2024,4,29,13
+762,"Grateful for the little things today, feeling really blessed",Gratitude,Twitter,India,#family,28,9,4.0,2025-12-22 12:00:00,2025,12,22,12
+763,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Canada,#food,65,26,0.0,2023-10-12 11:00:00,2023,10,12,11
+764,Surprise visit from an old friend made my whole week,Joy,Twitter,USA,#nature #fitness #motivation,79,30,12.0,2025-07-14 22:00:00,2025,7,14,22
+765,"Dancing around the kitchen, today is just a good day",Joy,Facebook,Australia,#motivation #travel,37,15,2.0,2025-04-08 22:00:00,2025,4,8,22
+766,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,USA,#photography #art,52,15,5.0,2024-12-23 09:00:00,2024,12,23,9
+767,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Australia,#photography,49,13,3.0,2024-09-10 22:00:00,2024,9,10,22
+768,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Brazil,#coffee #weekend #news,8,3,1.0,2025-04-08 01:00:00,2025,4,8,1
+769,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,India,#nature #art #fashion,11,5,2.0,2023-04-18 07:00:00,2023,4,18,7
+770,Surprise visit from an old friend made my whole week,Joy,Instagram,India,#photography #music,192,79,9.0,2023-05-21 07:00:00,2023,5,21,7
+771,"So thankful for my team, could not have shipped this without them",Gratitude,Twitter,UK,#love,46,15,5.0,2023-08-03 16:00:00,2023,8,3,16
+772,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,Japan,#music #nature #work,7,3,1.0,2025-04-18 14:00:00,2025,4,18,14
+773,Surprise visit from an old friend made my whole week,Joy,Instagram,Australia,#weekend #gaming #travel,87,34,16.0,2024-04-18 11:00:00,2024,4,18,11
+774,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Facebook,UK,#tech #travel #fitness,14,4,2.0,2023-08-16 06:00:00,2023,8,16,6
+775,Surprise visit from an old friend made my whole week,Joy,Twitter,USA,#sports,83,35,6.0,2023-02-19 12:00:00,2023,2,19,12
+776,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,USA,#family #news #motivation,62,21,6.0,2024-06-19 06:00:00,2024,6,19,6
+777,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,India,#travel #fitness,100,35,18.0,2024-03-12 11:00:00,2024,3,12,11
+778,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,Japan,#food #love,46,16,7.0,2023-07-14 08:00:00,2023,7,14,8
+779,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Australia,#travel,156,64,13.0,2023-01-26 21:00:00,2023,1,26,21
+780,Heading to a meeting downtown later this afternoon,Neutral,Facebook,USA,#weekend #motivation #news,83,26,9.0,2025-04-05 17:00:00,2025,4,5,17
+781,"Angry that my order arrived broken again, third time this month",Anger,Twitter,Brazil,#tech #sports #family,18,5,2.0,2025-05-03 04:00:00,2025,5,3,4
+782,"Really disappointed with the service today, expected so much better",Negative,Facebook,UK,#family,49,18,5.0,2023-09-27 22:00:00,2023,9,27,22
+783,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Brazil,#weekend,39,10,2.0,2024-06-24 15:00:00,2024,6,24,15
+784,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,UK,#books,25,8,2.0,2023-10-05 08:00:00,2023,10,5,8
+785,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,Canada,#fashion #music #photography,83,34,15.0,2024-03-23 12:00:00,2024,3,23,12
+786,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Nigeria,#sports,69,26,7.0,2023-04-30 04:00:00,2023,4,30,4
+787,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,UK,#family #fitness #tech,39,16,5.0,2025-11-02 01:00:00,2025,11,2,1
+788,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,Australia,#news,19,7,2.0,2025-02-28 10:00:00,2025,2,28,10
+789,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,France,#nature #tech,170,80,35.0,2025-09-13 18:00:00,2025,9,13,18
+790,"Can't believe how bad that experience was, never going back",Negative,Instagram,USA,#photography #coffee #travel,28,9,3.0,2023-11-20 08:00:00,2023,11,20,8
+791,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#weekend #food #news,14,5,2.0,2025-08-13 09:00:00,2025,8,13,9
+792,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Australia,#books,40,13,4.0,2024-07-21 23:00:00,2024,7,21,23
+793,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,UK,#motivation #health #photography,65,26,7.0,2023-08-05 23:00:00,2023,8,5,23
+794,"Dancing around the kitchen, today is just a good day",Joy,Twitter,USA,#fashion,30,10,4.0,2023-12-30 11:00:00,2023,12,30,11
+795,"Dancing around the kitchen, today is just a good day",Joy,Twitter,India,#photography #travel,45,20,4.0,2025-06-07 01:00:00,2025,6,7,1
+796,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Australia,#love,24,8,3.0,2025-04-28 16:00:00,2025,4,28,16
+797,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,UK,#food #photography,27,11,4.0,2025-02-27 17:00:00,2025,2,27,17
+798,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,UK,#love #food #motivation,129,49,11.0,2023-09-05 21:00:00,2023,9,5,21
+799,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Brazil,#weekend #love #fashion,59,21,7.0,2024-12-10 22:00:00,2024,12,10,22
+800,"Angry that my order arrived broken again, third time this month",Anger,Instagram,India,#food #tech,162,61,24.0,2025-10-27 15:00:00,2025,10,27,15
+801,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,Brazil,#travel #coffee #work,11,4,1.0,2023-02-23 02:00:00,2023,2,23,2
+802,Furious about the delayed flight with zero updates from staff,Anger,Twitter,India,#motivation,84,31,14.0,2023-12-18 05:00:00,2023,12,18,5
+803,"So frustrated with how that meeting went, nothing got resolved",Anger,Facebook,Japan,#art #nature #books,16,5,2.0,2023-03-29 17:00:00,2023,3,29,17
+804,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Canada,#work #love,112,35,13.0,2023-04-24 14:00:00,2023,4,24,14
+805,Furious about the delayed flight with zero updates from staff,Anger,Twitter,USA,#music #sports,20,7,1.0,2025-12-28 10:00:00,2025,12,28,10
+806,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Nigeria,#love #music #photography,28,7,3.0,2023-09-21 09:00:00,2023,9,21,9
+807,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,India,#family #health #motivation,24,9,3.0,2023-07-16 17:00:00,2023,7,16,17
+808,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#sports #tech,71,20,13.0,2023-03-22 10:00:00,2023,3,22,10
+809,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#news #work #food,127,43,18.0,2025-12-10 03:00:00,2025,12,10,3
+810,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,Australia,#fitness #travel,17,7,3.0,2024-05-28 23:00:00,2024,5,28,23
+811,"Can't believe how bad that experience was, never going back",Negative,Twitter,USA,#work #art,9,4,1.0,2025-05-16 08:00:00,2025,5,16,8
+812,Surprise visit from an old friend made my whole week,Joy,Twitter,UK,#photography #sports #motivation,100,26,11.0,2023-10-02 06:00:00,2023,10,2,6
+813,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Facebook,USA,#tech #books,19,7,3.0,2024-12-02 01:00:00,2024,12,2,1
+814,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,India,#art,56,21,5.0,2025-08-28 11:00:00,2025,8,28,11
+815,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,India,#love #weekend,18,6,3.0,2025-01-04 23:00:00,2025,1,4,23
+816,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,India,#fitness #photography #travel,53,22,8.0,2024-07-20 03:00:00,2024,7,20,3
+817,"Can't believe how bad that experience was, never going back",Negative,Facebook,UK,#love #coffee #gaming,54,17,7.0,2023-08-19 05:00:00,2023,8,19,5
+818,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#coffee #family,179,44,19.0,2023-09-13 04:00:00,2023,9,13,4
+819,"Can't believe how bad that experience was, never going back",Negative,Instagram,Canada,#gaming #weekend,138,54,11.0,2024-10-15 02:00:00,2024,10,15,2
+820,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,UK,#fashion #books,82,26,16.0,2024-05-09 14:00:00,2024,5,9,14
+821,"Really disappointed with the service today, expected so much better",Negative,Twitter,Canada,#weekend #sports #work,38,10,6.0,2023-02-20 07:00:00,2023,2,20,7
+822,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,USA,#family #gaming,55,19,7.0,2023-08-03 18:00:00,2023,8,3,18
+823,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,USA,#photography,66,27,7.0,2024-04-18 09:00:00,2024,4,18,9
+824,Surprise visit from an old friend made my whole week,Joy,Instagram,UK,#tech #weekend #fashion,58,17,7.0,2023-07-15 15:00:00,2023,7,15,15
+825,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,India,#love #gaming #tech,70,33,9.0,2024-08-29 02:00:00,2024,8,29,2
+826,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,UK,#news #music #nature,17,5,2.0,2023-11-26 07:00:00,2023,11,26,7
+827,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Germany,#motivation #sports,11,4,2.0,2023-11-16 09:00:00,2023,11,16,9
+828,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,UK,#nature #coffee,60,17,5.0,2023-04-29 01:00:00,2023,4,29,1
+829,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,India,#books #sports #music,21,7,1.0,2024-07-05 10:00:00,2024,7,5,10
+830,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Canada,#music,14,5,2.0,2023-07-26 11:00:00,2023,7,26,11
+831,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,USA,#art #work #food,255,70,13.0,2024-11-21 09:00:00,2024,11,21,9
+832,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,India,#sports #photography #family,65,32,7.0,2025-10-24 12:00:00,2025,10,24,12
+833,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,UK,#nature #travel,11,4,1.0,2025-09-25 19:00:00,2025,9,25,19
+834,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,India,#books #music,37,12,5.0,2024-12-31 18:00:00,2024,12,31,18
+835,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#fashion #music #motivation,51,20,10.0,2025-06-03 00:00:00,2025,6,3,0
+836,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Germany,#music #photography #nature,95,42,4.0,2025-10-05 15:00:00,2025,10,5,15
+837,Furious about the delayed flight with zero updates from staff,Anger,Instagram,Japan,#fashion,37,15,8.0,2025-01-16 21:00:00,2025,1,16,21
+838,"Can't believe how bad that experience was, never going back",Negative,Facebook,USA,#travel #food,29,8,3.0,2023-10-09 20:00:00,2023,10,9,20
+839,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,Canada,#motivation,50,18,7.0,2024-07-02 07:00:00,2024,7,2,7
+840,"Really disappointed with the service today, expected so much better",Negative,Instagram,Germany,#music #news #food,91,23,6.0,2025-07-27 18:00:00,2025,7,27,18
+841,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,UK,#travel #gaming #photography,38,15,6.0,2025-01-01 19:00:00,2025,1,1,19
+842,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Germany,#love #coffee,205,55,25.0,2024-02-01 08:00:00,2024,2,1,8
+843,Furious about the delayed flight with zero updates from staff,Anger,Instagram,Canada,#coffee,107,33,13.0,2023-07-04 20:00:00,2023,7,4,20
+844,"Can't believe how bad that experience was, never going back",Negative,Twitter,Nigeria,#fashion #photography #love,64,22,3.0,2023-06-07 15:00:00,2023,6,7,15
+845,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,France,#work,63,23,8.0,2024-02-17 18:00:00,2024,2,17,18
+846,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,USA,#fitness,71,24,11.0,2025-05-31 17:00:00,2025,5,31,17
+847,"Can't believe how bad that experience was, never going back",Negative,Twitter,India,#motivation #tech,47,20,5.0,2024-08-28 18:00:00,2024,8,28,18
+848,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,Canada,#gaming,26,10,4.0,2023-03-07 22:00:00,2023,3,7,22
+849,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,USA,#family,55,21,9.0,2025-10-02 20:00:00,2025,10,2,20
+850,Heading to a meeting downtown later this afternoon,Neutral,Facebook,UK,#music #health #art,48,14,5.0,2024-03-19 10:00:00,2024,3,19,10
+851,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Twitter,France,#photography #travel #family,98,43,18.0,2024-03-03 13:00:00,2024,3,3,13
+852,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#music #sports #health,15,5,2.0,2025-06-16 15:00:00,2025,6,16,15
+853,"Can't believe how bad that experience was, never going back",Negative,Facebook,India,#books #work #family,15,7,2.0,2024-02-17 20:00:00,2024,2,17,20
+854,Heading to a meeting downtown later this afternoon,Neutral,Facebook,Brazil,#tech #coffee #news,33,15,4.0,2024-11-06 09:00:00,2024,11,6,9
+855,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,UK,#nature #books,64,24,8.0,2025-10-05 07:00:00,2025,10,5,7
+856,"Can't wait for the concert this weekend, counting down the hours",Excitement,Instagram,India,#health #coffee #music,20,8,0.0,2024-07-21 17:00:00,2024,7,21,17
+857,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,France,#motivation,24,5,3.0,2024-11-03 22:00:00,2024,11,3,22
+858,"Really disappointed with the service today, expected so much better",Negative,Facebook,India,#photography #music,60,20,4.0,2024-01-23 21:00:00,2024,1,23,21
+859,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#travel #nature,13,5,2.0,2025-09-02 03:00:00,2025,9,2,3
+860,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#love #coffee #gaming,30,12,6.0,2023-03-24 22:00:00,2023,3,24,22
+861,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Japan,#fitness #coffee,125,36,19.0,2023-10-30 18:00:00,2023,10,30,18
+862,Surprise visit from an old friend made my whole week,Joy,Instagram,UK,#work #travel,101,34,11.0,2025-12-21 03:00:00,2025,12,21,3
+863,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,India,#photography,38,8,3.0,2024-06-14 00:00:00,2024,6,14,0
+864,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,USA,#love #news,93,34,9.0,2023-07-11 04:00:00,2023,7,11,4
+865,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,India,#books #art #travel,50,13,10.0,2024-03-29 22:00:00,2024,3,29,22
+866,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,Japan,#music #nature,29,12,3.0,2023-10-07 18:00:00,2023,10,7,18
+867,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,India,#nature #fitness #tech,23,9,1.0,2024-07-29 13:00:00,2024,7,29,13
+868,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,France,#fitness,90,29,15.0,2023-09-16 15:00:00,2023,9,16,15
+869,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,UK,#weekend #nature #gaming,14,5,3.0,2024-03-13 09:00:00,2024,3,13,9
+870,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,India,#fitness,56,19,10.0,2025-09-21 21:00:00,2025,9,21,21
+871,"Angry that my order arrived broken again, third time this month",Anger,Instagram,Brazil,#gaming,75,27,12.0,2023-04-01 03:00:00,2023,4,1,3
+872,"Dancing around the kitchen, today is just a good day",Joy,Twitter,India,#tech #food,49,14,8.0,2025-04-16 07:00:00,2025,4,16,7
+873,"Dancing around the kitchen, today is just a good day",Joy,Facebook,UK,#motivation #music,14,5,2.0,2023-03-27 04:00:00,2023,3,27,4
+874,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Brazil,#art,100,27,4.0,2024-05-15 20:00:00,2024,5,15,20
+875,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,UK,#fashion #health,38,10,5.0,2025-01-01 12:00:00,2025,1,1,12
+876,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,India,#news,21,7,3.0,2025-11-12 16:00:00,2025,11,12,16
+877,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,France,#motivation,35,12,4.0,2023-10-01 22:00:00,2023,10,1,22
+878,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,USA,#photography #fashion,63,23,7.0,2023-02-27 04:00:00,2023,2,27,4
+879,"Can't believe how bad that experience was, never going back",Negative,Instagram,UK,#photography,77,24,6.0,2025-04-02 23:00:00,2025,4,2,23
+880,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#food #family,14,6,1.0,2025-09-05 03:00:00,2025,9,5,3
+881,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,UK,#music #nature,40,14,8.0,2024-09-10 18:00:00,2024,9,10,18
+882,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,USA,#work #fashion,69,25,13.0,2023-03-08 16:00:00,2023,3,8,16
+883,"Traffic ruined my whole morning, this city needs better planning",Negative,Facebook,Australia,#art,81,29,10.0,2024-07-02 19:00:00,2024,7,2,19
+884,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#sports #family,51,20,7.0,2024-03-04 03:00:00,2024,3,4,3
+885,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Australia,#tech,59,22,5.0,2024-05-09 23:00:00,2024,5,9,23
+886,"Dancing around the kitchen, today is just a good day",Joy,Twitter,UK,#news #fitness #health,209,78,30.0,2023-03-01 19:00:00,2023,3,1,19
+887,Surprise visit from an old friend made my whole week,Joy,Twitter,UK,#gaming,90,35,17.0,2023-12-14 02:00:00,2023,12,14,2
+888,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,UK,#music #art #tech,17,4,1.0,2025-12-29 13:00:00,2025,12,29,13
+889,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Australia,#news,69,18,10.0,2023-02-20 19:00:00,2023,2,20,19
+890,Heading to a meeting downtown later this afternoon,Neutral,Instagram,India,#travel #love,90,31,13.0,2025-09-28 11:00:00,2025,9,28,11
+891,"Really disappointed with the service today, expected so much better",Negative,Twitter,UK,#travel #love,31,11,4.0,2024-07-20 09:00:00,2024,7,20,9
+892,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,Brazil,#photography #coffee #news,56,21,10.0,2024-10-02 06:00:00,2024,10,2,6
+893,Heading to a meeting downtown later this afternoon,Neutral,Twitter,Canada,#travel,17,6,3.0,2025-10-19 12:00:00,2025,10,19,12
+894,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,USA,#health #love #nature,24,9,3.0,2023-08-27 23:00:00,2023,8,27,23
+895,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,Nigeria,#health,57,16,8.0,2025-12-13 14:00:00,2025,12,13,14
+896,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Facebook,UK,#weekend #love,24,8,3.0,2023-10-31 17:00:00,2023,10,31,17
+897,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,USA,#fashion,64,18,6.0,2024-01-18 18:00:00,2024,1,18,18
+898,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,India,#motivation,39,14,5.0,2024-05-07 18:00:00,2024,5,7,18
+899,Heading to a meeting downtown later this afternoon,Neutral,Twitter,USA,#art #motivation #photography,27,7,4.0,2024-10-20 09:00:00,2024,10,20,9
+900,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,USA,#food,142,52,18.0,2023-12-20 18:00:00,2023,12,20,18
+901,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,Australia,#news #gaming,100,28,8.0,2025-05-18 07:00:00,2025,5,18,7
+902,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,USA,#coffee,11,4,1.0,2023-01-24 14:00:00,2023,1,24,14
+903,"Really disappointed with the service today, expected so much better",Negative,Twitter,Germany,#love #books #food,11,4,1.0,2024-12-30 07:00:00,2024,12,30,7
+904,"Grateful for the little things today, feeling really blessed",Gratitude,Instagram,Japan,#health,44,16,4.0,2024-12-19 22:00:00,2024,12,19,22
+905,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,Canada,#work,10,3,1.0,2024-08-08 17:00:00,2024,8,8,17
+906,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Australia,#books,127,40,17.0,2024-11-02 14:00:00,2024,11,2,14
+907,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Australia,#music #fitness,40,11,6.0,2025-03-29 10:00:00,2025,3,29,10
+908,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,France,#photography #work,59,16,5.0,2025-09-17 12:00:00,2025,9,17,12
+909,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,UK,#food #motivation,68,24,7.0,2023-08-28 18:00:00,2023,8,28,18
+910,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#art,6,2,1.0,2024-06-06 06:00:00,2024,6,6,6
+911,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,India,#weekend #work,42,16,5.0,2024-09-07 19:00:00,2024,9,7,19
+912,Furious about the delayed flight with zero updates from staff,Anger,Facebook,India,#art #sports #health,28,11,3.0,2024-01-13 06:00:00,2024,1,13,6
+913,Heading to a meeting downtown later this afternoon,Neutral,Facebook,USA,#nature,40,14,5.0,2025-12-02 03:00:00,2025,12,2,3
+914,"Dancing around the kitchen, today is just a good day",Joy,Facebook,Canada,#love #tech,61,21,10.0,2024-07-14 17:00:00,2024,7,14,17
+915,"Can't believe how bad that experience was, never going back",Negative,Facebook,USA,#nature #family,131,39,22.0,2024-10-10 17:00:00,2024,10,10,17
+916,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,Nigeria,#love,96,31,,2023-08-02 08:00:00,2023,8,2,8
+917,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,UK,#food #music #family,39,11,5.0,2024-03-31 15:00:00,2024,3,31,15
+918,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#gaming,39,12,3.0,2024-11-15 17:00:00,2024,11,15,17
+919,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,USA,#love #coffee,111,39,22.0,2024-04-14 18:00:00,2024,4,14,18
+920,"Can't believe how bad that experience was, never going back",Negative,Instagram,UK,#nature #food #fashion,65,22,,2025-04-23 22:00:00,2025,4,23,22
+921,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,UK,#gaming #weekend,25,13,3.0,2023-05-30 20:00:00,2023,5,30,20
+922,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,USA,#food #nature #love,64,18,11.0,2023-06-18 10:00:00,2023,6,18,10
+923,"Dancing around the kitchen, today is just a good day",Joy,Instagram,UK,#news,83,29,8.0,2024-01-07 05:00:00,2024,1,7,5
+924,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,USA,#sports #family,17,5,3.0,2023-12-15 02:00:00,2023,12,15,2
+925,"Dancing around the kitchen, today is just a good day",Joy,Twitter,UK,#books #travel #food,32,11,6.0,2025-06-11 13:00:00,2025,6,11,13
+926,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,UK,#weekend #travel #photography,13,4,1.0,2025-08-08 15:00:00,2025,8,8,15
+927,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,UK,#love #gaming #coffee,2,1,0.0,2024-05-31 16:00:00,2024,5,31,16
+928,Rainy days like this make me a little nostalgic and sad,Sadness,Facebook,UK,#sports #work,105,34,16.0,2024-07-07 00:00:00,2024,7,7,0
+929,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,USA,#health #art #fitness,72,25,16.0,2023-11-19 16:00:00,2023,11,19,16
+930,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#fashion #health,52,17,5.0,2024-08-05 18:00:00,2024,8,5,18
+931,"Angry that my order arrived broken again, third time this month",Anger,Twitter,USA,#music #photography #weekend,27,8,5.0,2025-02-12 17:00:00,2025,2,12,17
+932,"Really disappointed with the service today, expected so much better",Negative,Twitter,Australia,#health #fitness,41,13,5.0,2025-03-02 12:00:00,2025,3,2,12
+933,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,France,#nature #news,27,9,2.0,2025-11-27 00:00:00,2025,11,27,0
+934,"Can't believe how bad that experience was, never going back",Negative,Instagram,Nigeria,#art #photography,28,10,3.0,2024-09-24 11:00:00,2024,9,24,11
+935,"Really disappointed with the service today, expected so much better",Negative,Instagram,India,#travel #photography,45,17,5.0,2024-01-08 15:00:00,2024,1,8,15
+936,"Really disappointed with the service today, expected so much better",Negative,Twitter,India,#fashion #weekend,104,35,8.0,2023-03-18 13:00:00,2023,3,18,13
+937,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,UK,#art,63,21,8.0,2025-01-23 13:00:00,2025,1,23,13
+938,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,Germany,#food #family,28,7,4.0,2025-05-30 12:00:00,2025,5,30,12
+939,"Traffic ruined my whole morning, this city needs better planning",Negative,Facebook,Germany,#news,112,42,15.0,2024-08-27 13:00:00,2024,8,27,13
+940,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Brazil,#love #photography #music,39,12,4.0,2025-10-07 07:00:00,2025,10,7,7
+941,"Can't believe how bad that experience was, never going back",Negative,Twitter,Nigeria,#news #tech,21,8,2.0,2023-12-14 14:00:00,2023,12,14,14
+942,"Said goodbye to a good friend who moved away, feeling low",Sadness,Facebook,India,#love #nature,43,18,5.0,2023-02-28 06:00:00,2023,2,28,6
+943,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Germany,#music #motivation,115,39,15.0,2024-11-24 11:00:00,2024,11,24,11
+944,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Germany,#motivation,101,30,17.0,2023-05-13 09:00:00,2023,5,13,9
+945,Heading to a meeting downtown later this afternoon,Neutral,Twitter,UK,#food #nature,22,8,3.0,2023-04-03 17:00:00,2023,4,3,17
+946,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,Nigeria,#weekend #photography #health,14,5,1.0,2025-02-07 21:00:00,2025,2,7,21
+947,"Can't wait for the concert this weekend, counting down the hours",Excitement,Instagram,USA,#books,49,16,5.0,2024-04-20 15:00:00,2024,4,20,15
+948,"Dancing around the kitchen, today is just a good day",Joy,Facebook,France,#work #photography #family,48,15,6.0,2024-10-23 03:00:00,2024,10,23,3
+949,"Can't wait for the concert this weekend, counting down the hours",Excitement,Facebook,Germany,#news #photography #gaming,57,22,9.0,2025-03-29 16:00:00,2025,3,29,16
+950,Heading to a meeting downtown later this afternoon,Neutral,Twitter,USA,#news #work,91,34,16.0,2024-02-23 07:00:00,2024,2,23,7
+951,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Canada,#nature,75,25,14.0,2024-10-31 01:00:00,2024,10,31,1
+952,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#work #fashion,48,13,6.0,2024-08-13 04:00:00,2024,8,13,4
+953,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,Germany,#books,45,17,7.0,2024-09-27 23:00:00,2024,9,27,23
+954,"Really disappointed with the service today, expected so much better",Negative,Twitter,Germany,#sports #travel,83,26,5.0,2025-02-09 10:00:00,2025,2,9,10
+955,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,Canada,#art #travel,58,21,8.0,2024-02-21 04:00:00,2024,2,21,4
+956,"Traffic ruined my whole morning, this city needs better planning",Negative,Facebook,Brazil,#music #food,17,6,1.0,2024-07-06 03:00:00,2024,7,6,3
+957,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,USA,#work #family #art,107,27,13.0,2024-10-09 15:00:00,2024,10,9,15
+958,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,UK,#coffee #food #music,128,45,31.0,2023-06-03 18:00:00,2023,6,3,18
+959,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,India,#tech #fitness,135,51,18.0,2023-08-20 08:00:00,2023,8,20,8
+960,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,USA,#weekend,83,32,7.0,2023-04-08 02:00:00,2023,4,8,2
+961,"Really disappointed with the service today, expected so much better",Negative,Instagram,India,#music #photography #sports,79,28,11.0,2023-08-05 08:00:00,2023,8,5,8
+962,"Really disappointed with the service today, expected so much better",Negative,Twitter,UK,#love,40,10,4.0,2024-04-25 15:00:00,2024,4,25,15
+963,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,UK,#coffee,43,18,4.0,2025-10-23 02:00:00,2025,10,23,2
+964,Surprise visit from an old friend made my whole week,Joy,Twitter,India,#fashion,126,47,26.0,2025-10-07 06:00:00,2025,10,7,6
+965,"Really disappointed with the service today, expected so much better",Negative,Facebook,Brazil,#music #food,35,10,6.0,2025-04-15 00:00:00,2025,4,15,0
+966,"Really disappointed with the service today, expected so much better",Negative,Instagram,UK,#health #fitness #work,37,11,5.0,2024-09-02 11:00:00,2024,9,2,11
+967,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,Nigeria,#love #tech #family,42,15,4.0,2023-08-10 04:00:00,2023,8,10,4
+968,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,India,#love,71,27,8.0,2024-01-28 04:00:00,2024,1,28,4
+969,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,UK,#travel #sports #family,131,43,24.0,2025-04-19 02:00:00,2025,4,19,2
+970,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,India,#love #travel #music,17,7,2.0,2025-09-22 17:00:00,2025,9,22,17
+971,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,India,#nature #fitness,109,28,0.0,2025-11-19 11:00:00,2025,11,19,11
+972,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,UK,#books #family #motivation,69,21,15.0,2024-03-01 22:00:00,2024,3,1,22
+973,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,India,#photography #books,105,26,13.0,2024-06-16 09:00:00,2024,6,16,9
+974,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,USA,#books #motivation #nature,9,3,1.0,2024-07-11 05:00:00,2024,7,11,5
+975,Heading to a meeting downtown later this afternoon,Neutral,Twitter,UK,#music,86,37,14.0,2023-03-03 04:00:00,2023,3,3,4
+976,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Canada,#news #coffee,26,12,4.0,2023-05-08 22:00:00,2023,5,8,22
+977,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,India,#motivation #nature,53,19,8.0,2023-02-19 14:00:00,2023,2,19,14
+978,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,Brazil,#art,71,23,7.0,2025-03-18 07:00:00,2025,3,18,7
+979,Heading to a meeting downtown later this afternoon,Neutral,Instagram,UK,#travel #coffee,24,8,2.0,2023-09-03 15:00:00,2023,9,3,15
+980,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,Japan,#nature,27,10,4.0,2025-02-05 13:00:00,2025,2,5,13
+981,"Can't believe how bad that experience was, never going back",Negative,Facebook,Germany,#motivation #travel #health,9,2,2.0,2024-02-15 02:00:00,2024,2,15,2
+982,"Said goodbye to a good friend who moved away, feeling low",Sadness,Facebook,Japan,#news #books,55,18,5.0,2025-05-19 16:00:00,2025,5,19,16
+983,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,Brazil,#food #music,34,14,3.0,2023-05-07 02:00:00,2023,5,7,2
+984,Heading to a meeting downtown later this afternoon,Neutral,Instagram,USA,#weekend #sports,67,20,11.0,2023-12-23 04:00:00,2023,12,23,4
+985,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,India,#food #sports,56,18,6.0,2023-08-13 17:00:00,2023,8,13,17
+986,"Dancing around the kitchen, today is just a good day",Joy,Facebook,USA,#books #art,42,15,4.0,2024-04-22 10:00:00,2024,4,22,10
+987,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Germany,#work,49,18,5.0,2024-09-07 05:00:00,2024,9,7,5
+988,"Angry that my order arrived broken again, third time this month",Anger,Twitter,Canada,#travel #news,49,16,6.0,2023-07-04 01:00:00,2023,7,4,1
+989,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,UK,#music #family #weekend,12,4,1.0,2024-12-31 14:00:00,2024,12,31,14
+990,"Really disappointed with the service today, expected so much better",Negative,Instagram,Nigeria,#motivation #love #fitness,56,21,6.0,2025-11-22 16:00:00,2025,11,22,16
+991,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#food #sports #coffee,77,35,10.0,2023-02-17 04:00:00,2023,2,17,4
+992,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Canada,#photography,71,24,9.0,2023-04-05 09:00:00,2023,4,5,9
+993,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Instagram,Australia,#nature #tech,61,21,10.0,2025-11-08 08:00:00,2025,11,8,8
+994,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,USA,#travel #nature #health,24,10,5.0,2024-12-11 21:00:00,2024,12,11,21
+995,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,Canada,#food #work,41,13,7.0,2025-10-04 18:00:00,2025,10,4,18
+996,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,Germany,#fitness #music,58,16,9.0,2025-02-11 06:00:00,2025,2,11,6
+997,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#coffee #motivation #tech,48,17,5.0,2025-02-24 12:00:00,2025,2,24,12
+998,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,India,#family #love #fashion,82,33,8.0,2023-06-22 22:00:00,2023,6,22,22
+999,"Dancing around the kitchen, today is just a good day",Joy,Facebook,UK,#work,88,32,11.0,2024-07-14 08:00:00,2024,7,14,8
+1000,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,Australia,#travel #tech,43,15,6.0,2024-02-05 03:00:00,2024,2,5,3
+1001,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#fashion,22,6,3.0,2025-07-01 07:00:00,2025,7,1,7
+1002,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,Japan,#gaming,24,8,3.0,2023-02-17 14:00:00,2023,2,17,14
+1003,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Nigeria,#food #work,33,14,4.0,2023-01-20 23:00:00,2023,1,20,23
+1004,"Angry that my order arrived broken again, third time this month",Anger,Twitter,USA,#nature,40,12,6.0,2024-09-01 07:00:00,2024,9,1,7
+1005,Rainy days like this make me a little nostalgic and sad,Sadness,Instagram,UK,#work #fitness #art,23,8,4.0,2025-11-28 01:00:00,2025,11,28,1
+1006,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,Canada,#fashion #music #tech,32,11,5.0,2025-12-25 04:00:00,2025,12,25,4
+1007,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,Australia,#motivation,63,20,7.0,2024-10-11 09:00:00,2024,10,11,9
+1008,"Can't believe how bad that experience was, never going back",Negative,Twitter,India,#fashion #sports #tech,5,2,0.0,2024-04-15 02:00:00,2024,4,15,2
+1009,Heading to a meeting downtown later this afternoon,Neutral,Instagram,USA,#tech #family #coffee,72,27,6.0,2023-10-26 00:00:00,2023,10,26,0
+1010,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#love,43,16,4.0,2025-12-20 15:00:00,2025,12,20,15
+1011,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,France,#motivation #family #work,66,20,9.0,2023-07-20 19:00:00,2023,7,20,19
+1012,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,India,#sports,183,49,26.0,2023-05-19 05:00:00,2023,5,19,5
+1013,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Brazil,#love,64,23,4.0,2024-07-10 12:00:00,2024,7,10,12
+1014,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,India,#fitness,29,9,3.0,2024-03-05 13:00:00,2024,3,5,13
+1015,"Can't believe how bad that experience was, never going back",Negative,Twitter,Nigeria,#nature #music #coffee,66,29,9.0,2024-06-26 16:00:00,2024,6,26,16
+1016,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,USA,#nature #family,52,23,4.0,2025-09-14 23:00:00,2025,9,14,23
+1017,"Celebrating a big milestone today, feeling so happy right now",Joy,Instagram,USA,#coffee #art #weekend,72,32,10.0,2023-10-23 21:00:00,2023,10,23,21
+1018,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Facebook,Nigeria,#sports #fitness,42,13,5.0,2025-08-17 07:00:00,2025,8,17,7
+1019,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Japan,#art #weekend,94,36,9.0,2023-08-20 23:00:00,2023,8,20,23
+1020,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,UK,#gaming #sports #music,76,30,9.0,2023-12-21 00:00:00,2023,12,21,0
+1021,Rainy days like this make me a little nostalgic and sad,Sadness,Facebook,UK,#news #gaming #fashion,27,10,4.0,2023-01-05 23:00:00,2023,1,5,23
+1022,"Really disappointed with the service today, expected so much better",Negative,Instagram,India,#health #sports #motivation,177,59,15.0,2025-01-13 03:00:00,2025,1,13,3
+1023,Surprise visit from an old friend made my whole week,Joy,Facebook,India,#food #nature #tech,22,9,2.0,2025-07-29 02:00:00,2025,7,29,2
+1024,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,USA,#weekend,72,25,10.0,2025-08-28 02:00:00,2025,8,28,2
+1025,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Nigeria,#sports,78,28,7.0,2023-07-03 02:00:00,2023,7,3,2
+1026,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,UK,#love,33,9,2.0,2025-04-19 11:00:00,2025,4,19,11
+1027,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,Australia,#sports,82,31,5.0,2023-06-04 15:00:00,2023,6,4,15
+1028,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,USA,#health #tech,31,10,3.0,2024-11-19 17:00:00,2024,11,19,17
+1029,Furious about the delayed flight with zero updates from staff,Anger,Instagram,USA,#music,60,22,4.0,2025-02-08 00:00:00,2025,2,8,0
+1030,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,Canada,#love,83,30,9.0,2023-06-17 07:00:00,2023,6,17,7
+1031,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,UK,#weekend #family,46,17,9.0,2023-05-02 03:00:00,2023,5,2,3
+1032,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,Canada,#food #photography,22,8,1.0,2023-03-21 03:00:00,2023,3,21,3
+1033,"Grateful for the little things today, feeling really blessed",Gratitude,Instagram,USA,#food,73,28,8.0,2025-02-14 17:00:00,2025,2,14,17
+1034,"Can't believe how bad that experience was, never going back",Negative,Facebook,Japan,#food #gaming #coffee,14,5,3.0,2024-11-04 15:00:00,2024,11,4,15
+1035,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Australia,#motivation,16,4,2.0,2023-05-11 05:00:00,2023,5,11,5
+1036,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Brazil,#motivation #health #books,8,3,1.0,2024-07-01 07:00:00,2024,7,1,7
+1037,"Can't believe how bad that experience was, never going back",Negative,Twitter,USA,#art #sports,6,2,1.0,2025-05-21 22:00:00,2025,5,21,22
+1038,"Can't believe how bad that experience was, never going back",Negative,Twitter,UK,#news #photography #books,6,2,1.0,2023-09-18 13:00:00,2023,9,18,13
+1039,"Just tried the best coffee ever, highly recommend this place",Positive,Twitter,UK,#motivation #food,120,36,23.0,2024-10-25 05:00:00,2024,10,25,5
+1040,Surprise visit from an old friend made my whole week,Joy,Twitter,India,#gaming #fitness,6,2,1.0,2023-11-17 22:00:00,2023,11,17,22
+1041,"Can't believe how bad that experience was, never going back",Negative,Twitter,UK,#food,17,6,2.0,2023-10-13 04:00:00,2023,10,13,4
+1042,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,USA,#family #gaming #food,61,15,4.0,2024-03-05 06:00:00,2024,3,5,6
+1043,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,UK,#food,103,34,13.0,2024-01-21 16:00:00,2024,1,21,16
+1044,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,UK,#gaming #coffee #health,110,45,7.0,2024-06-26 12:00:00,2024,6,26,12
+1045,Rainy days like this make me a little nostalgic and sad,Sadness,Twitter,UK,#art #photography #coffee,22,7,2.0,2023-08-13 01:00:00,2023,8,13,1
+1046,"Can't believe how bad that experience was, never going back",Negative,Twitter,USA,#music,44,15,4.0,2024-03-03 19:00:00,2024,3,3,19
+1047,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,UK,#music,37,15,6.0,2024-11-12 05:00:00,2024,11,12,5
+1048,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,Canada,#health #love,68,27,7.0,2024-02-29 16:00:00,2024,2,29,16
+1049,"Really disappointed with the service today, expected so much better",Negative,Facebook,UK,#health #tech #work,37,15,5.0,2024-12-19 08:00:00,2024,12,19,8
+1050,"Said goodbye to a good friend who moved away, feeling low",Sadness,Twitter,UK,#family #coffee #art,56,12,3.0,2023-05-07 18:00:00,2023,5,7,18
+1051,"Dancing around the kitchen, today is just a good day",Joy,Instagram,India,#fashion,42,18,,2023-05-31 21:00:00,2023,5,31,21
+1052,Heading to a meeting downtown later this afternoon,Neutral,Twitter,Germany,#work,31,12,2.0,2025-08-05 18:00:00,2025,8,5,18
+1053,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,UK,#nature,160,76,16.0,2024-05-20 22:00:00,2024,5,20,22
+1054,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,Canada,#work #weekend #music,28,9,6.0,2024-10-29 12:00:00,2024,10,29,12
+1055,"Grateful for the little things today, feeling really blessed",Gratitude,Twitter,Japan,#travel #food,45,12,7.0,2025-03-21 01:00:00,2025,3,21,1
+1056,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,India,#books #fashion #weekend,60,21,7.0,2023-06-09 12:00:00,2023,6,9,12
+1057,"So frustrated with how that meeting went, nothing got resolved",Anger,Facebook,Nigeria,#travel,35,12,9.0,2025-11-30 11:00:00,2025,11,30,11
+1058,Furious about the delayed flight with zero updates from staff,Anger,Twitter,Germany,#gaming #music #photography,85,33,7.0,2024-04-09 17:00:00,2024,4,9,17
+1059,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#food,57,23,9.0,2025-09-01 05:00:00,2025,9,1,5
+1060,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,India,#nature,24,8,1.0,2024-04-01 16:00:00,2024,4,1,16
+1061,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,Australia,#love,21,7,2.0,2024-03-20 10:00:00,2024,3,20,10
+1062,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,France,#coffee #fitness #motivation,58,22,4.0,2024-10-19 16:00:00,2024,10,19,16
+1063,"Loving this new routine, feels so refreshing and full of energy",Positive,Twitter,India,#food #coffee #fitness,48,16,6.0,2023-07-29 10:00:00,2023,7,29,10
+1064,"Can't believe how bad that experience was, never going back",Negative,Instagram,USA,#health #weekend,35,12,4.0,2024-10-28 09:00:00,2024,10,28,9
+1065,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,Canada,#fashion #weekend #books,24,10,3.0,2025-12-12 05:00:00,2025,12,12,5
+1066,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,USA,#photography #health,39,16,6.0,2024-12-07 19:00:00,2024,12,7,19
+1067,Surprise visit from an old friend made my whole week,Joy,Twitter,Australia,#love #work #weekend,50,20,5.0,2023-03-18 01:00:00,2023,3,18,1
+1068,"Can't believe how bad that experience was, never going back",Negative,Instagram,India,#fitness #news #photography,123,42,16.0,2025-02-03 05:00:00,2025,2,3,5
+1069,"Can't believe how bad that experience was, never going back",Negative,Twitter,Australia,#nature #sports #coffee,26,6,4.0,2023-02-06 10:00:00,2023,2,6,10
+1070,"Grateful for the little things today, feeling really blessed",Gratitude,Twitter,Brazil,#food #fashion #books,60,21,4.0,2023-04-24 03:00:00,2023,4,24,3
+1071,Heading to a meeting downtown later this afternoon,Neutral,Facebook,Canada,#news,30,9,3.0,2023-11-08 22:00:00,2023,11,8,22
+1072,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,Canada,#weekend,46,16,6.0,2023-11-30 08:00:00,2023,11,30,8
+1073,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Australia,#fitness #food,39,12,6.0,2023-01-04 05:00:00,2023,1,4,5
+1074,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,Brazil,#gaming #coffee #health,34,12,6.0,2023-01-19 06:00:00,2023,1,19,6
+1075,Heading to a meeting downtown later this afternoon,Neutral,Facebook,Brazil,#health #work #motivation,11,3,1.0,2025-05-14 04:00:00,2025,5,14,4
+1076,Heading to a meeting downtown later this afternoon,Neutral,Twitter,USA,#tech #love,15,4,2.0,2024-05-12 15:00:00,2024,5,12,15
+1077,Rainy days like this make me a little nostalgic and sad,Sadness,Instagram,Canada,#family #nature #food,105,43,9.0,2023-08-07 11:00:00,2023,8,7,11
+1078,"So frustrated with how that meeting went, nothing got resolved",Anger,Instagram,USA,#weekend #sports,49,15,7.0,2024-04-15 05:00:00,2024,4,15,5
+1079,Furious about the delayed flight with zero updates from staff,Anger,Instagram,Brazil,#weekend #fashion,77,27,8.0,2025-01-28 20:00:00,2025,1,28,20
+1080,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Canada,#sports #family #gaming,64,25,7.0,2025-03-15 15:00:00,2025,3,15,15
+1081,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,India,#news #photography,39,15,5.0,2023-11-12 09:00:00,2023,11,12,9
+1082,"Dancing around the kitchen, today is just a good day",Joy,Facebook,USA,#health #nature #work,49,19,7.0,2023-07-02 12:00:00,2023,7,2,12
+1083,Rainy days like this make me a little nostalgic and sad,Sadness,Facebook,UK,#work #health,34,12,3.0,2025-11-16 15:00:00,2025,11,16,15
+1084,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,Australia,#food #family #nature,35,14,3.0,2024-11-22 03:00:00,2024,11,22,3
+1085,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,USA,#news #nature,72,30,10.0,2025-12-12 19:00:00,2025,12,12,19
+1086,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Instagram,USA,#photography,57,21,0.0,2023-12-02 06:00:00,2023,12,2,6
+1087,"Dancing around the kitchen, today is just a good day",Joy,Instagram,Nigeria,#photography #tech,106,27,10.0,2023-05-02 00:00:00,2023,5,2,0
+1088,"Can't wait for the concert this weekend, counting down the hours",Excitement,Instagram,Germany,#motivation,18,6,1.0,2024-02-23 12:00:00,2024,2,23,12
+1089,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#family #photography,75,29,13.0,2023-12-25 21:00:00,2023,12,25,21
+1090,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,UK,#love #family,168,54,17.0,2025-02-26 17:00:00,2025,2,26,17
+1091,Surprise visit from an old friend made my whole week,Joy,Twitter,France,#news #photography,167,72,16.0,2025-02-23 07:00:00,2025,2,23,7
+1092,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,Australia,#work #family,19,7,2.0,2023-03-20 09:00:00,2023,3,20,9
+1093,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,Canada,#news #sports,31,11,3.0,2024-10-05 14:00:00,2024,10,5,14
+1094,"Dancing around the kitchen, today is just a good day",Joy,Twitter,UK,#weekend #nature,18,7,2.0,2024-01-11 05:00:00,2024,1,11,5
+1095,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,UK,#music #family #photography,59,20,7.0,2024-11-04 19:00:00,2024,11,4,19
+1096,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,USA,#food,74,27,8.0,2024-03-04 07:00:00,2024,3,4,7
+1097,"Dancing around the kitchen, today is just a good day",Joy,Twitter,Australia,#health #gaming #sports,92,36,9.0,2024-08-11 05:00:00,2024,8,11,5
+1098,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Facebook,USA,#tech,75,21,6.0,2025-02-22 02:00:00,2025,2,22,2
+1099,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,USA,#fashion,9,3,1.0,2023-11-18 16:00:00,2023,11,18,16
+1100,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,Australia,#music #books #art,42,16,5.0,2023-08-07 00:00:00,2023,8,7,0
+1101,"Watched a documentary last night, still processing my thoughts",Neutral,Twitter,Japan,#news,25,9,3.0,2025-02-12 19:00:00,2025,2,12,19
+1102,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Australia,#weekend,35,15,2.0,2025-11-03 23:00:00,2025,11,3,23
+1103,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,India,#coffee #health #fitness,45,12,7.0,2024-05-01 02:00:00,2024,5,1,2
+1104,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,India,#work #nature #books,9,2,1.0,2025-12-28 02:00:00,2025,12,28,2
+1105,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,India,#travel,92,36,15.0,2023-07-22 22:00:00,2023,7,22,22
+1106,Heading to a meeting downtown later this afternoon,Neutral,Instagram,UK,#fitness #travel #motivation,35,14,5.0,2025-06-15 02:00:00,2025,6,15,2
+1107,Heading to a meeting downtown later this afternoon,Neutral,Twitter,India,#sports #books #nature,25,9,4.0,2025-12-18 09:00:00,2025,12,18,9
+1108,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,India,#nature #fitness #motivation,105,39,22.0,2023-11-25 20:00:00,2023,11,25,20
+1109,"Dancing around the kitchen, today is just a good day",Joy,Facebook,Canada,#nature,8,3,1.0,2023-06-11 03:00:00,2023,6,11,3
+1110,"Really disappointed with the service today, expected so much better",Negative,Twitter,Nigeria,#books #family #coffee,55,17,4.0,2024-12-27 15:00:00,2024,12,27,15
+1111,"Angry that my order arrived broken again, third time this month",Anger,Twitter,France,#gaming #news,81,25,5.0,2025-08-09 09:00:00,2025,8,9,9
+1112,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,USA,#love,100,36,19.0,2023-04-02 10:00:00,2023,4,2,10
+1113,"Grateful for the little things today, feeling really blessed",Gratitude,Instagram,UK,#tech,85,34,16.0,2024-12-02 22:00:00,2024,12,2,22
+1114,"So thankful for my team, could not have shipped this without them",Gratitude,Facebook,USA,#art #nature,54,16,4.0,2025-08-12 15:00:00,2025,8,12,15
+1115,"Angry that my order arrived broken again, third time this month",Anger,Facebook,UK,#news #love,65,22,6.0,2023-02-05 07:00:00,2023,2,5,7
+1116,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,UK,#tech,37,12,4.0,2024-07-19 22:00:00,2024,7,19,22
+1117,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,USA,#news,19,7,3.0,2023-03-26 13:00:00,2023,3,26,13
+1118,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,Germany,#motivation #art,177,62,12.0,2023-07-13 02:00:00,2023,7,13,2
+1119,Heading to a meeting downtown later this afternoon,Neutral,Twitter,India,#work,62,20,3.0,2024-06-16 09:00:00,2024,6,16,9
+1120,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,Nigeria,#tech #photography #music,34,14,7.0,2023-12-25 05:00:00,2023,12,25,5
+1121,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,USA,#work #books,20,6,3.0,2023-04-04 15:00:00,2023,4,4,15
+1122,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,USA,#fashion #news,4,1,1.0,2025-05-26 20:00:00,2025,5,26,20
+1123,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,India,#news #fitness,44,12,5.0,2023-08-11 00:00:00,2023,8,11,0
+1124,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,USA,#food #coffee #gaming,3,1,0.0,2025-08-10 18:00:00,2025,8,10,18
+1125,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,UK,#sports #books #photography,42,16,2.0,2023-07-13 21:00:00,2023,7,13,21
+1126,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,France,#travel #family,37,14,3.0,2024-07-23 23:00:00,2024,7,23,23
+1127,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,USA,#love,45,17,6.0,2025-03-07 15:00:00,2025,3,7,15
+1128,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,USA,#health,151,57,4.0,2024-06-09 07:00:00,2024,6,9,7
+1129,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,Canada,#books #sports,37,17,4.0,2024-04-01 03:00:00,2024,4,1,3
+1130,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,India,#health,35,11,4.0,2025-04-02 22:00:00,2025,4,2,22
+1131,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,Canada,#work #travel,19,5,2.0,2023-01-13 09:00:00,2023,1,13,9
+1132,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,UK,#news #gaming #work,82,24,8.0,2025-06-23 08:00:00,2025,6,23,8
+1133,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,Brazil,#nature #love,46,14,4.0,2025-01-25 17:00:00,2025,1,25,17
+1134,"Had such a great day exploring the city, everything felt perfect",Positive,Instagram,USA,#gaming #music,67,20,3.0,2025-04-17 17:00:00,2025,4,17,17
+1135,"Celebrating a big milestone today, feeling so happy right now",Joy,Facebook,India,#weekend #love #sports,65,23,8.0,2024-04-05 19:00:00,2024,4,5,19
+1136,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,Australia,#nature #music,10,4,1.0,2024-02-25 21:00:00,2024,2,25,21
+1137,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,Brazil,#art #nature,11,5,1.0,2024-09-18 21:00:00,2024,9,18,21
+1138,"Celebrating a big milestone today, feeling so happy right now",Joy,Twitter,UK,#gaming #weekend #family,14,5,2.0,2024-12-03 04:00:00,2024,12,3,4
+1139,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Canada,#work #motivation,46,21,5.0,2025-10-10 04:00:00,2025,10,10,4
+1140,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,USA,#work,92,31,9.0,2025-07-27 04:00:00,2025,7,27,4
+1141,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,USA,#art #music #coffee,1,0,0.0,2023-03-01 15:00:00,2023,3,1,15
+1142,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,USA,#gaming #work,91,37,13.0,2023-06-16 13:00:00,2023,6,16,13
+1143,Rainy days like this make me a little nostalgic and sad,Sadness,Facebook,Australia,#fitness #health,25,6,2.0,2025-11-02 20:00:00,2025,11,2,20
+1144,"Had such a great day exploring the city, everything felt perfect",Positive,Facebook,UK,#books,90,28,11.0,2024-03-01 20:00:00,2024,3,1,20
+1145,"Really disappointed with the service today, expected so much better",Negative,Twitter,Australia,#weekend #fitness,54,20,5.0,2024-09-27 19:00:00,2024,9,27,19
+1146,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,USA,#food #fitness,104,36,11.0,2023-03-03 01:00:00,2023,3,3,1
+1147,Heading to a meeting downtown later this afternoon,Neutral,Instagram,Brazil,#art,146,50,24.0,2023-04-25 16:00:00,2023,4,25,16
+1148,"Appreciate everyone who checked in on me this week, means a lot",Gratitude,Facebook,Brazil,#fitness,25,7,4.0,2024-03-23 20:00:00,2024,3,23,20
+1149,"Loving this new routine, feels so refreshing and full of energy",Positive,Instagram,USA,#fashion #nature,118,41,19.0,2025-02-24 23:00:00,2025,2,24,23
+1150,"Missing home a lot today, some days are just harder than others",Sadness,Facebook,USA,#gaming #family #fitness,25,10,3.0,2025-04-25 08:00:00,2025,4,25,8
+1151,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,USA,#fashion #love #health,122,43,17.0,2025-09-06 18:00:00,2025,9,6,18
+1152,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,Brazil,#tech #music,27,8,1.0,2023-08-04 09:00:00,2023,8,4,9
+1153,"Really disappointed with the service today, expected so much better",Negative,Twitter,USA,#sports #nature,59,17,6.0,2023-08-10 03:00:00,2023,8,10,3
+1154,Heading to a meeting downtown later this afternoon,Neutral,Twitter,Canada,#weekend #photography #art,137,42,15.0,2024-08-16 08:00:00,2024,8,16,8
+1155,"Traffic ruined my whole morning, this city needs better planning",Negative,Instagram,India,#health #motivation,98,36,17.0,2024-08-21 06:00:00,2024,8,21,6
+1156,"Can't wait for the concert this weekend, counting down the hours",Excitement,Twitter,Germany,#motivation #fitness,29,11,3.0,2023-02-10 21:00:00,2023,2,10,21
+1157,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,India,#news #books #food,13,4,2.0,2024-05-04 04:00:00,2024,5,4,4
+1158,"Angry that my order arrived broken again, third time this month",Anger,Twitter,India,#photography,10,2,1.0,2025-09-09 03:00:00,2025,9,9,3
+1159,"Dancing around the kitchen, today is just a good day",Joy,Twitter,France,#food #travel #tech,57,21,9.0,2023-06-29 13:00:00,2023,6,29,13
+1160,Heading to a meeting downtown later this afternoon,Neutral,Instagram,USA,#photography,62,19,7.0,2025-06-16 13:00:00,2025,6,16,13
+1161,Surprise visit from an old friend made my whole week,Joy,Twitter,Brazil,#books #fitness #nature,15,6,2.0,2024-05-04 13:00:00,2024,5,4,13
+1162,Heading to a meeting downtown later this afternoon,Neutral,Instagram,USA,#music,110,34,6.0,2024-07-28 03:00:00,2024,7,28,3
+1163,Furious about the delayed flight with zero updates from staff,Anger,Facebook,India,#art #nature,54,16,3.0,2024-12-03 11:00:00,2024,12,3,11
+1164,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Nigeria,#fashion,38,14,1.0,2025-02-11 22:00:00,2025,2,11,22
+1165,"Grateful for the little things today, feeling really blessed",Gratitude,Twitter,Australia,#travel #work,107,50,16.0,2024-11-29 02:00:00,2024,11,29,2
+1166,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,Australia,#coffee #tech,6,2,1.0,2023-04-24 19:00:00,2023,4,24,19
+1167,"Said goodbye to a good friend who moved away, feeling low",Sadness,Facebook,UK,#gaming #tech #nature,24,9,4.0,2023-11-20 03:00:00,2023,11,20,3
+1168,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,India,#love #travel #family,98,36,9.0,2025-07-14 05:00:00,2025,7,14,5
+1169,"Said goodbye to a good friend who moved away, feeling low",Sadness,Facebook,UK,#sports,13,3,1.0,2023-02-13 21:00:00,2023,2,13,21
+1170,"Really disappointed with the service today, expected so much better",Negative,Twitter,India,#health,73,21,8.0,2025-02-22 07:00:00,2025,2,22,7
+1171,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,India,#photography #nature,88,20,16.0,2024-07-23 12:00:00,2024,7,23,12
+1172,"Just tried the best coffee ever, highly recommend this place",Positive,Instagram,UK,#travel #photography #sports,3,1,1.0,2023-05-12 09:00:00,2023,5,12,9
+1173,"Traffic ruined my whole morning, this city needs better planning",Negative,Twitter,UK,#books #coffee,109,46,17.0,2023-05-15 14:00:00,2023,5,15,14
+1174,Heading to a meeting downtown later this afternoon,Neutral,Instagram,UK,#love #news,94,35,13.0,2025-12-09 09:00:00,2025,12,9,9
+1175,"Really disappointed with the service today, expected so much better",Negative,Instagram,UK,#weekend #motivation #coffee,43,15,7.0,2023-02-03 10:00:00,2023,2,3,10
+1176,"Watched a documentary last night, still processing my thoughts",Neutral,Instagram,USA,#fashion,17,5,2.0,2023-01-25 19:00:00,2023,1,25,19
+1177,"Said goodbye to a good friend who moved away, feeling low",Sadness,Instagram,Brazil,#health #weekend #sports,128,43,13.0,2023-01-19 13:00:00,2023,1,19,13
+1178,"Really disappointed with the service today, expected so much better",Negative,Twitter,Canada,#sports #gaming,14,6,2.0,2024-11-19 13:00:00,2024,11,19,13
+1179,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,USA,#love,58,21,5.0,2025-10-11 19:00:00,2025,10,11,19
+1180,"Had such a great day exploring the city, everything felt perfect",Positive,Twitter,Australia,#art #sports,15,5,2.0,2023-07-08 10:00:00,2023,7,8,10
+1181,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,Brazil,#love #food,65,17,5.0,2025-05-21 19:00:00,2025,5,21,19
+1182,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,USA,#nature #books,78,33,13.0,2025-02-26 17:00:00,2025,2,26,17
+1183,"Just finished reading an article about the economy, interesting stats",Neutral,Twitter,USA,#work #food,27,9,4.0,2023-09-09 21:00:00,2023,9,9,21
+1184,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,USA,#work #books,109,29,19.0,2023-03-19 10:00:00,2023,3,19,10
+1185,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,USA,#nature #travel #tech,62,19,3.0,2024-06-18 13:00:00,2024,6,18,13
+1186,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Facebook,Germany,#food #tech #coffee,13,4,3.0,2023-03-30 03:00:00,2023,3,30,3
+1187,Heading to a meeting downtown later this afternoon,Neutral,Twitter,France,#work #books,12,4,1.0,2023-05-05 02:00:00,2023,5,5,2
+1188,"Just finished reading an article about the economy, interesting stats",Neutral,Facebook,USA,#coffee #sports,17,6,1.0,2024-05-25 02:00:00,2024,5,25,2
+1189,New project kickoff tomorrow and I am thrilled to get started,Excitement,Twitter,Australia,#weekend #nature #love,39,13,4.0,2025-06-12 15:00:00,2025,6,12,15
+1190,"Can't believe how bad that experience was, never going back",Negative,Instagram,USA,#weekend,185,72,32.0,2025-12-24 07:00:00,2025,12,24,7
+1191,"Just booked tickets for the trip, so pumped for this adventure",Excitement,Twitter,Canada,#love #books #family,131,46,17.0,2024-11-18 06:00:00,2024,11,18,6
+1192,"Really disappointed with the service today, expected so much better",Negative,Twitter,Australia,#tech,26,10,3.0,2023-10-30 14:00:00,2023,10,30,14
+1193,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,UK,#travel #fashion,21,7,2.0,2023-12-26 09:00:00,2023,12,26,9
+1194,"Loving this new routine, feels so refreshing and full of energy",Positive,Facebook,USA,#love,56,28,4.0,2024-11-01 03:00:00,2024,11,1,3
+1195,"Just tried the best coffee ever, highly recommend this place",Positive,Facebook,Canada,#travel,55,18,9.0,2023-07-09 13:00:00,2023,7,9,13
+1196,"Grateful for the little things today, feeling really blessed",Gratitude,Twitter,France,#weekend #books #photography,98,30,15.0,2024-07-21 13:00:00,2024,7,21,13
+1197,"Missing home a lot today, some days are just harder than others",Sadness,Twitter,UK,#music,99,30,17.0,2025-04-21 03:00:00,2025,4,21,3
+1198,"Missing home a lot today, some days are just harder than others",Sadness,Instagram,USA,#motivation #tech #gaming,31,11,4.0,2025-07-11 06:00:00,2025,7,11,6
+1199,"So frustrated with how that meeting went, nothing got resolved",Anger,Twitter,USA,#travel #work #gaming,9,2,0.0,2023-03-06 05:00:00,2023,3,6,5
+1200,"Just finished reading an article about the economy, interesting stats",Neutral,Instagram,Canada,#motivation #news #fashion,100,36,7.0,2023-11-13 16:00:00,2023,11,13,16
+637,"Dancing around the kitchen, today is just a good day",Joy,Instagram,USA,#sports #health,64,20,7.0,2023-05-21 23:00:00,2023,5,21,23
+684,New project kickoff tomorrow and I am thrilled to get started,Excitement,Instagram,Australia,#work,64,23,7.0,2025-12-15 12:00:00,2025,12,15,12
+1034,"Can't believe how bad that experience was, never going back",Negative,Facebook,Japan,#food #gaming #coffee,14,5,3.0,2024-11-04 15:00:00,2024,11,4,15
+191,New project kickoff tomorrow and I am thrilled to get started,Excitement,Facebook,Japan,#art,91,26,13.0,2023-12-21 07:00:00,2023,12,21,7
+1084,"Watched a documentary last night, still processing my thoughts",Neutral,Facebook,Australia,#food #family #nature,35,14,3.0,2024-11-22 03:00:00,2024,11,22,3
